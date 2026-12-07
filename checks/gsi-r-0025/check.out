@@ -1,0 +1,16 @@
+[1] the file
+  2622 rows
+[2] certificates
+  1118 rows: no image in the recorded Z_w (0.3 s)
+[3] controls
+  408 matrices found here (15 pairs (n, k) with at least one): statements hold at every w | n, none excluded
+[4] tallies and digests
+  exists paper paper                         8
+  no matrix congruence certificate        1118
+  no matrix paper paper                     10
+  undecided                               1486
+  1 SHA-256 digest matches SHA256SUMS
+[5] the table
+  the rows are the 2622 Open rows of the table
+  926 listed matrices (792 rows): statements hold at every w | n, none excluded
+ALL CHECKS PASSED (71 s)

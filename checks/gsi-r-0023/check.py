@@ -4,7 +4,7 @@
 Pure Python 3 (standard library only), exact integer arithmetic throughout.  Mathematics:
 https://generalised.si/research/circulant-weighing-matrices-120r-100
 
-  python3 check.py        steps 0-9 (about 15 seconds); exit status 0 only if every check passes
+  python3 check.py        steps 0-9 (about 2 seconds); exit status 0 only if every check passes
 
 Conventions.  A first row a = (a_0, ..., a_{n-1}) is the element sum a_i x^i of Z[Z_n] = Z[x]/(x^n - 1); a^(-1) has
 coefficients a_{-i}.  CW(n, k): entries 0, +-1, k nonzero, a a^(-1) = k, i.e. the periodic autocorrelation

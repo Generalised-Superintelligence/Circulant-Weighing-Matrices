@@ -1,0 +1,2623 @@
+n,k,status,argument,data,evidence
+112,36,no matrix,paper,GSI-R-0005,paper
+112,100,no matrix,paper,GSI-R-0005,paper
+120,100,no matrix,paper,GSI-R-0005,paper
+132,81,undecided,,,
+140,121,undecided,,,
+154,144,undecided,,,
+155,100,undecided,,,
+155,144,no matrix,congruence,155,certificate
+156,81,no matrix,paper,GSI-R-0005,paper
+156,100,no matrix,paper,GSI-R-0005,paper
+156,144,undecided,,,
+160,121,undecided,,,
+161,144,undecided,,,
+165,100,no matrix,paper,GSI-R-0005,paper
+165,144,undecided,,,
+167,144,no matrix,congruence,167,certificate
+168,121,undecided,,,
+168,144,undecided,,,
+170,144,no matrix,congruence,17,certificate
+180,36,exists,paper,GSI-R-0005,paper
+180,144,undecided,,,
+182,64,undecided,,,
+182,100,no matrix,paper,GSI-R-0005,paper
+182,144,undecided,,,
+184,144,undecided,,,
+187,144,no matrix,congruence,17,certificate
+188,144,no matrix,congruence,47,certificate
+190,121,undecided,,,
+190,144,no matrix,congruence,19,certificate
+191,144,no matrix,congruence,191,certificate
+192,169,undecided,,,
+195,81,no matrix,paper,GSI-R-0005,paper
+195,100,no matrix,paper,GSI-R-0005,paper
+198,81,no matrix,paper,GSI-R-0005,paper
+198,196,no matrix,congruence,33,certificate
+199,196,no matrix,congruence,199,certificate
+200,121,undecided,,,
+202,100,no matrix,congruence,101,certificate
+203,36,no matrix,congruence,203,certificate
+203,144,no matrix,congruence,29,certificate
+203,196,undecided,,,
+204,36,undecided,,,
+204,100,undecided,,,
+204,144,undecided,,,
+206,64,no matrix,congruence,103,certificate
+206,196,no matrix,congruence,103,certificate
+207,36,undecided,,,
+207,81,undecided,,,
+208,81,undecided,,,
+208,100,undecided,,,
+208,169,undecided,,,
+208,196,undecided,,,
+210,36,undecided,,,
+210,81,undecided,,,
+210,121,undecided,,,
+210,144,undecided,,,
+210,169,undecided,,,
+213,36,no matrix,congruence,71,certificate
+213,81,no matrix,congruence,71,certificate
+213,100,undecided,,,
+213,144,no matrix,congruence,71,certificate
+214,36,no matrix,congruence,107,certificate
+215,36,no matrix,congruence,43,certificate
+215,144,no matrix,congruence,43,certificate
+217,196,undecided,,,
+218,36,no matrix,congruence,109,certificate
+218,100,no matrix,congruence,109,certificate
+218,196,no matrix,congruence,109,certificate
+220,36,undecided,,,
+220,64,no matrix,congruence,55,certificate
+220,100,undecided,,,
+220,144,undecided,,,
+221,36,undecided,,,
+221,100,undecided,,,
+221,144,undecided,,,
+221,196,no matrix,congruence,17,certificate
+222,196,no matrix,congruence,111,certificate
+223,196,no matrix,congruence,223,certificate
+224,36,undecided,,,
+224,64,undecided,,,
+224,100,undecided,,,
+224,169,undecided,,,
+224,196,undecided,,,
+228,49,undecided,,,
+228,100,no matrix,congruence,57,certificate
+228,121,undecided,,,
+230,36,no matrix,congruence,115,certificate
+230,64,no matrix,congruence,115,certificate
+230,144,undecided,,,
+231,36,undecided,,,
+231,81,undecided,,,
+231,144,undecided,,,
+231,225,no matrix,congruence,77,certificate
+232,36,undecided,,,
+232,196,undecided,,,
+234,64,no matrix,congruence,39,certificate
+234,81,undecided,,,
+234,100,undecided,,,
+234,144,undecided,,,
+234,169,undecided,,,
+234,196,undecided,,,
+234,225,undecided,,,
+235,36,no matrix,congruence,47,certificate
+235,144,no matrix,congruence,47,certificate
+235,196,no matrix,congruence,47,certificate
+236,36,no matrix,congruence,59,certificate
+236,100,no matrix,congruence,59,certificate
+236,196,no matrix,congruence,59,certificate
+236,225,no matrix,congruence,59,certificate
+237,100,no matrix,congruence,79,certificate
+238,36,undecided,,,
+238,64,undecided,,,
+238,100,undecided,,,
+238,144,undecided,,,
+238,225,no matrix,congruence,17,certificate
+239,36,no matrix,congruence,239,certificate
+239,100,no matrix,congruence,239,certificate
+239,144,no matrix,congruence,239,certificate
+239,225,no matrix,congruence,239,certificate
+240,49,undecided,,,
+240,81,undecided,,,
+240,100,exists,paper,GSI-R-0023,paper
+240,121,undecided,,,
+240,144,undecided,,,
+240,169,undecided,,,
+240,196,undecided,,,
+240,225,undecided,,,
+242,36,no matrix,congruence,121,certificate
+242,81,undecided,,,
+242,225,undecided,,,
+244,169,undecided,,,
+245,36,undecided,,,
+247,36,undecided,,,
+247,100,undecided,,,
+247,144,undecided,,,
+247,196,undecided,,,
+247,225,undecided,,,
+248,196,undecided,,,
+249,81,no matrix,congruence,83,certificate
+251,225,no matrix,congruence,251,certificate
+252,169,undecided,,,
+252,196,undecided,,,
+253,36,no matrix,congruence,253,certificate
+253,100,no matrix,congruence,253,certificate
+253,144,no matrix,congruence,253,certificate
+253,225,no matrix,congruence,23,certificate
+255,36,undecided,,,
+255,81,undecided,,,
+255,100,undecided,,,
+255,144,undecided,,,
+255,196,undecided,,,
+255,225,undecided,,,
+259,100,no matrix,congruence,37,certificate
+259,196,undecided,,,
+262,36,no matrix,congruence,131,certificate
+262,100,no matrix,congruence,131,certificate
+262,196,no matrix,congruence,131,certificate
+262,225,no matrix,congruence,131,certificate
+263,36,no matrix,congruence,263,certificate
+263,144,no matrix,congruence,263,certificate
+264,36,undecided,,,
+264,81,undecided,,,
+264,225,undecided,,,
+266,64,no matrix,congruence,133,certificate
+266,100,undecided,,,
+266,121,undecided,,,
+266,196,undecided,,,
+270,64,undecided,,,
+270,169,undecided,,,
+271,100,no matrix,congruence,271,certificate
+271,196,no matrix,congruence,271,certificate
+272,36,undecided,,,
+272,100,undecided,,,
+272,196,undecided,,,
+272,225,no matrix,congruence,34,certificate
+273,36,undecided,,,
+273,81,undecided,,,
+273,100,undecided,,,
+273,225,undecided,,,
+275,36,undecided,,,
+275,100,undecided,,,
+275,144,no matrix,congruence,25,certificate
+275,196,no matrix,congruence,25,certificate
+275,225,undecided,,,
+276,36,undecided,,,
+276,64,undecided,,,
+276,81,undecided,,,
+276,144,undecided,,,
+276,169,no matrix,congruence,23,certificate
+276,256,undecided,,,
+278,100,no matrix,congruence,139,certificate
+278,196,no matrix,congruence,139,certificate
+279,100,undecided,,,
+279,196,undecided,,,
+280,36,undecided,,,
+280,64,undecided,,,
+280,100,undecided,,,
+280,121,undecided,,,
+280,144,undecided,,,
+280,169,undecided,,,
+280,196,undecided,,,
+280,225,undecided,,,
+282,36,undecided,,,
+282,64,no matrix,congruence,47,certificate
+282,81,no matrix,congruence,47,certificate
+282,144,no matrix,congruence,47,certificate
+282,196,no matrix,congruence,47,certificate
+282,256,no matrix,congruence,47,certificate
+284,36,no matrix,congruence,71,certificate
+284,64,no matrix,congruence,71,certificate
+284,144,no matrix,congruence,71,certificate
+284,225,undecided,,,
+284,256,no matrix,congruence,71,certificate
+285,36,no matrix,congruence,95,certificate
+285,49,undecided,,,
+285,81,no matrix,congruence,95,certificate
+285,100,no matrix,congruence,57,certificate
+285,121,undecided,,,
+285,144,undecided,,,
+285,196,undecided,,,
+285,225,undecided,,,
+286,64,no matrix,congruence,143,certificate
+286,100,undecided,,,
+286,144,undecided,,,
+286,196,no matrix,congruence,143,certificate
+286,225,undecided,,,
+286,256,no matrix,congruence,143,certificate
+287,36,undecided,,,
+287,100,no matrix,congruence,41,certificate
+287,144,no matrix,congruence,41,certificate
+287,225,no matrix,congruence,41,certificate
+288,49,undecided,,,
+288,81,undecided,,,
+288,169,undecided,,,
+290,196,undecided,,,
+292,64,undecided,,,
+294,256,undecided,,,
+295,36,no matrix,congruence,59,certificate
+295,100,no matrix,congruence,59,certificate
+295,144,no matrix,congruence,59,certificate
+295,196,no matrix,congruence,59,certificate
+295,225,no matrix,congruence,59,certificate
+296,196,undecided,,,
+297,81,undecided,,,
+298,100,no matrix,congruence,149,certificate
+299,36,no matrix,congruence,299,certificate
+299,100,undecided,,,
+299,144,undecided,,,
+299,169,undecided,,,
+299,196,no matrix,congruence,23,certificate
+299,225,no matrix,congruence,23,certificate
+300,36,undecided,,,
+300,121,undecided,,,
+300,144,undecided,,,
+302,64,no matrix,congruence,151,certificate
+302,100,no matrix,congruence,151,certificate
+302,256,undecided,,,
+303,100,no matrix,congruence,101,certificate
+304,36,undecided,,,
+304,49,undecided,,,
+304,100,undecided,,,
+304,121,undecided,,,
+304,196,undecided,,,
+304,225,no matrix,congruence,38,certificate
+304,289,undecided,,,
+305,169,undecided,,,
+306,64,undecided,,,
+306,100,undecided,,,
+306,196,undecided,,,
+306,256,undecided,,,
+308,36,undecided,,,
+308,64,undecided,,,
+308,100,undecided,,,
+308,144,undecided,,,
+308,225,no matrix,congruence,77,certificate
+309,196,no matrix,congruence,103,certificate
+310,36,undecided,,,
+310,144,undecided,,,
+310,196,undecided,,,
+310,225,undecided,,,
+310,256,undecided,,,
+311,36,no matrix,congruence,311,certificate
+311,100,no matrix,congruence,311,certificate
+311,144,no matrix,congruence,311,certificate
+311,196,no matrix,congruence,311,certificate
+311,225,no matrix,congruence,311,certificate
+312,100,undecided,,,
+312,144,undecided,,,
+312,169,undecided,,,
+312,196,undecided,,,
+312,225,undecided,,,
+315,36,undecided,,,
+315,81,undecided,,,
+315,121,undecided,,,
+315,144,undecided,,,
+315,169,undecided,,,
+315,196,undecided,,,
+315,256,undecided,,,
+316,64,no matrix,congruence,79,certificate
+316,100,no matrix,congruence,79,certificate
+316,256,no matrix,congruence,79,certificate
+319,36,no matrix,congruence,319,certificate
+319,100,no matrix,congruence,319,certificate
+319,144,no matrix,congruence,29,certificate
+319,196,undecided,,,
+319,225,no matrix,congruence,29,certificate
+320,36,undecided,,,
+320,49,undecided,,,
+320,81,undecided,,,
+320,121,undecided,,,
+320,169,undecided,,,
+320,196,undecided,,,
+320,289,undecided,,,
+321,81,no matrix,congruence,107,certificate
+322,36,no matrix,congruence,161,certificate
+322,64,no matrix,congruence,161,certificate
+322,144,undecided,,,
+322,256,no matrix,congruence,161,certificate
+323,36,no matrix,congruence,323,certificate
+323,100,no matrix,congruence,323,certificate
+323,144,no matrix,congruence,323,certificate
+323,196,undecided,,,
+323,225,no matrix,congruence,323,certificate
+323,289,undecided,,,
+327,36,no matrix,congruence,109,certificate
+327,81,no matrix,congruence,109,certificate
+327,100,no matrix,congruence,109,certificate
+327,196,no matrix,congruence,109,certificate
+327,225,no matrix,congruence,109,certificate
+327,324,no matrix,congruence,109,certificate
+328,36,undecided,,,
+329,36,no matrix,congruence,329,certificate
+329,144,no matrix,congruence,47,certificate
+329,196,no matrix,congruence,47,certificate
+329,324,no matrix,congruence,329,certificate
+330,36,undecided,,,
+330,64,no matrix,congruence,55,certificate
+330,81,undecided,,,
+330,144,undecided,,,
+330,196,undecided,,,
+330,225,undecided,,,
+330,324,undecided,,,
+332,36,no matrix,congruence,83,certificate
+332,196,no matrix,congruence,83,certificate
+332,324,no matrix,congruence,83,certificate
+333,100,no matrix,congruence,37,certificate
+333,196,no matrix,congruence,111,certificate
+334,36,no matrix,congruence,167,certificate
+334,64,no matrix,congruence,167,certificate
+334,144,no matrix,congruence,167,certificate
+334,196,no matrix,congruence,167,certificate
+334,256,no matrix,congruence,167,certificate
+334,324,no matrix,congruence,167,certificate
+335,36,no matrix,congruence,67,certificate
+335,144,no matrix,congruence,67,certificate
+336,100,undecided,,,
+336,121,undecided,,,
+336,169,undecided,,,
+336,196,undecided,,,
+336,225,undecided,,,
+340,36,undecided,,,
+340,64,undecided,,,
+340,144,undecided,,,
+340,196,undecided,,,
+340,324,undecided,,,
+341,36,undecided,,,
+341,100,undecided,,,
+341,144,undecided,,,
+341,196,undecided,,,
+341,225,undecided,,,
+341,324,no matrix,congruence,31,certificate
+342,100,no matrix,congruence,57,certificate
+342,121,undecided,,,
+345,36,undecided,,,
+345,81,undecided,,,
+345,144,undecided,,,
+345,196,undecided,,,
+345,324,no matrix,congruence,115,certificate
+348,36,undecided,,,
+348,49,undecided,,,
+348,144,undecided,,,
+350,36,undecided,,,
+350,64,undecided,,,
+350,121,undecided,,,
+350,144,undecided,,,
+351,36,undecided,,,
+351,81,undecided,,,
+351,100,no matrix,congruence,351,certificate
+351,144,undecided,,,
+351,169,undecided,,,
+352,36,undecided,,,
+354,36,undecided,,,
+354,81,no matrix,congruence,59,certificate
+354,100,no matrix,congruence,59,certificate
+354,196,no matrix,congruence,59,certificate
+354,225,no matrix,congruence,59,certificate
+354,324,no matrix,congruence,59,certificate
+355,36,no matrix,congruence,71,certificate
+355,100,undecided,,,
+355,144,no matrix,congruence,71,certificate
+355,225,undecided,,,
+355,324,no matrix,congruence,71,certificate
+356,64,undecided,,,
+356,256,no matrix,congruence,89,certificate
+357,36,undecided,,,
+357,81,no matrix,congruence,119,certificate
+357,100,undecided,,,
+357,144,undecided,,,
+357,169,undecided,,,
+357,225,undecided,,,
+357,324,undecided,,,
+358,36,no matrix,congruence,179,certificate
+358,100,no matrix,congruence,179,certificate
+358,225,no matrix,congruence,179,certificate
+358,324,no matrix,congruence,179,certificate
+359,36,no matrix,congruence,359,certificate
+359,100,no matrix,congruence,359,certificate
+359,144,no matrix,congruence,359,certificate
+359,225,no matrix,congruence,359,certificate
+359,324,no matrix,congruence,359,certificate
+360,36,undecided,,,
+360,49,undecided,,,
+360,64,undecided,,,
+360,100,exists,paper,GSI-R-0023,paper
+360,144,undecided,,,
+360,169,undecided,,,
+360,196,undecided,,,
+360,225,undecided,,,
+360,289,undecided,,,
+362,36,no matrix,congruence,181,certificate
+362,100,no matrix,congruence,181,certificate
+362,225,undecided,,,
+362,324,no matrix,congruence,181,certificate
+363,81,undecided,,,
+363,225,undecided,,,
+364,64,undecided,,,
+364,81,undecided,,,
+364,100,undecided,,,
+364,225,undecided,,,
+366,169,undecided,,,
+367,196,no matrix,congruence,367,certificate
+368,36,undecided,,,
+368,64,undecided,,,
+368,100,undecided,,,
+368,144,undecided,,,
+368,225,no matrix,congruence,46,certificate
+368,256,undecided,,,
+368,324,undecided,,,
+369,100,no matrix,congruence,41,certificate
+370,36,no matrix,congruence,185,certificate
+370,196,no matrix,congruence,185,certificate
+371,36,no matrix,congruence,371,certificate
+371,100,no matrix,congruence,53,certificate
+371,144,no matrix,congruence,53,certificate
+371,225,no matrix,congruence,53,certificate
+372,196,undecided,,,
+372,256,undecided,,,
+374,36,undecided,,,
+374,64,no matrix,congruence,187,certificate
+374,100,undecided,,,
+374,144,undecided,,,
+374,196,undecided,,,
+374,225,no matrix,congruence,34,certificate
+374,256,undecided,,,
+374,324,undecided,,,
+376,36,undecided,,,
+376,64,undecided,,,
+376,144,no matrix,congruence,47,certificate
+376,196,no matrix,congruence,47,certificate
+376,256,no matrix,congruence,47,certificate
+376,324,undecided,,,
+377,225,no matrix,congruence,29,certificate
+378,169,undecided,,,
+378,196,undecided,,,
+378,361,undecided,,,
+380,36,no matrix,congruence,95,certificate
+380,64,no matrix,congruence,95,certificate
+380,100,undecided,,,
+380,121,undecided,,,
+380,144,undecided,,,
+380,196,undecided,,,
+380,225,no matrix,congruence,38,certificate
+382,36,no matrix,congruence,191,certificate
+382,64,no matrix,congruence,191,certificate
+382,100,no matrix,congruence,191,certificate
+382,144,no matrix,congruence,191,certificate
+382,225,no matrix,congruence,191,certificate
+382,256,no matrix,congruence,191,certificate
+382,324,no matrix,congruence,191,certificate
+383,36,no matrix,congruence,383,certificate
+383,144,no matrix,congruence,383,certificate
+383,196,no matrix,congruence,383,certificate
+383,324,no matrix,congruence,383,certificate
+384,49,undecided,,,
+384,81,undecided,,,
+384,169,undecided,,,
+384,289,undecided,,,
+384,361,undecided,,,
+385,36,undecided,,,
+385,100,undecided,,,
+385,144,undecided,,,
+385,196,undecided,,,
+385,225,undecided,,,
+385,324,undecided,,,
+387,49,undecided,,,
+390,81,undecided,,,
+390,100,undecided,,,
+390,121,undecided,,,
+390,144,undecided,,,
+390,225,undecided,,,
+390,324,undecided,,,
+391,36,no matrix,congruence,391,certificate
+391,100,no matrix,congruence,391,certificate
+391,144,no matrix,congruence,391,certificate
+391,196,no matrix,congruence,391,certificate
+391,225,no matrix,congruence,391,certificate
+391,324,no matrix,congruence,391,certificate
+392,64,undecided,,,
+392,256,undecided,,,
+393,81,no matrix,congruence,131,certificate
+393,225,no matrix,congruence,131,certificate
+395,36,no matrix,congruence,79,certificate
+395,100,no matrix,congruence,79,certificate
+395,144,no matrix,congruence,79,certificate
+395,225,no matrix,congruence,79,certificate
+396,36,undecided,,,
+396,81,undecided,,,
+396,169,undecided,,,
+396,196,undecided,,,
+396,225,undecided,,,
+396,324,undecided,,,
+398,64,no matrix,congruence,199,certificate
+398,100,no matrix,congruence,199,certificate
+398,196,no matrix,congruence,199,certificate
+398,256,no matrix,congruence,199,certificate
+399,49,undecided,,,
+399,100,no matrix,congruence,57,certificate
+399,121,undecided,,,
+400,36,undecided,,,
+400,49,undecided,,,
+400,121,undecided,,,
+400,196,undecided,,,
+403,36,undecided,,,
+403,100,undecided,,,
+403,196,undecided,,,
+403,324,no matrix,congruence,31,certificate
+404,100,no matrix,congruence,101,certificate
+405,361,undecided,,,
+406,36,no matrix,congruence,203,certificate
+406,64,no matrix,congruence,203,certificate
+406,144,no matrix,congruence,203,certificate
+406,196,undecided,,,
+407,36,no matrix,congruence,407,certificate
+407,100,no matrix,congruence,407,certificate
+407,144,no matrix,congruence,37,certificate
+407,196,no matrix,congruence,407,certificate
+407,225,no matrix,congruence,37,certificate
+407,324,no matrix,congruence,37,certificate
+408,36,undecided,,,
+408,100,undecided,,,
+408,144,undecided,,,
+408,196,undecided,,,
+408,225,no matrix,congruence,34,certificate
+410,36,no matrix,congruence,205,certificate
+412,64,no matrix,congruence,103,certificate
+412,196,no matrix,congruence,103,certificate
+412,256,no matrix,congruence,103,certificate
+413,36,no matrix,congruence,413,certificate
+413,100,no matrix,congruence,59,certificate
+413,144,no matrix,congruence,59,certificate
+413,196,no matrix,congruence,59,certificate
+413,225,no matrix,congruence,59,certificate
+413,324,no matrix,congruence,59,certificate
+414,36,undecided,,,
+414,64,undecided,,,
+414,81,undecided,,,
+414,144,undecided,,,
+414,196,undecided,,,
+414,256,undecided,,,
+414,324,undecided,,,
+415,36,no matrix,congruence,83,certificate
+415,144,no matrix,congruence,83,certificate
+415,196,no matrix,congruence,83,certificate
+415,324,no matrix,congruence,83,certificate
+416,81,undecided,,,
+416,100,undecided,,,
+416,169,undecided,,,
+416,196,undecided,,,
+416,225,undecided,,,
+418,36,no matrix,congruence,209,certificate
+418,100,no matrix,congruence,209,certificate
+418,196,no matrix,congruence,209,certificate
+418,225,no matrix,congruence,38,certificate
+418,324,no matrix,congruence,209,certificate
+419,225,no matrix,congruence,419,certificate
+420,36,undecided,,,
+420,81,undecided,,,
+420,121,undecided,,,
+420,144,undecided,,,
+420,169,undecided,,,
+420,196,undecided,,,
+420,256,undecided,,,
+420,324,undecided,,,
+422,100,no matrix,congruence,211,certificate
+423,36,undecided,,,
+423,81,undecided,,,
+423,144,no matrix,congruence,47,certificate
+423,196,no matrix,congruence,141,certificate
+424,36,undecided,,,
+425,36,undecided,,,
+425,196,undecided,,,
+426,36,undecided,,,
+426,64,no matrix,congruence,71,certificate
+426,81,no matrix,congruence,71,certificate
+426,144,no matrix,congruence,71,certificate
+426,225,undecided,,,
+426,256,no matrix,congruence,71,certificate
+426,324,no matrix,congruence,71,certificate
+427,169,undecided,,,
+428,36,no matrix,congruence,107,certificate
+428,324,no matrix,congruence,107,certificate
+429,36,undecided,,,
+429,81,undecided,,,
+429,100,undecided,,,
+429,144,undecided,,,
+429,196,no matrix,congruence,143,certificate
+429,324,undecided,,,
+430,36,undecided,,,
+430,64,no matrix,congruence,215,certificate
+430,121,undecided,,,
+430,144,no matrix,congruence,43,certificate
+431,36,no matrix,congruence,431,certificate
+431,100,no matrix,congruence,431,certificate
+431,144,no matrix,congruence,431,certificate
+431,225,no matrix,congruence,431,certificate
+431,324,no matrix,congruence,431,certificate
+432,49,undecided,,,
+432,169,undecided,,,
+432,361,undecided,,,
+434,196,undecided,,,
+434,256,undecided,,,
+435,196,undecided,,,
+436,36,no matrix,congruence,109,certificate
+436,100,no matrix,congruence,109,certificate
+436,196,no matrix,congruence,109,certificate
+436,225,no matrix,congruence,109,certificate
+436,324,no matrix,congruence,109,certificate
+437,36,no matrix,congruence,437,certificate
+437,100,no matrix,congruence,437,certificate
+437,144,no matrix,congruence,437,certificate
+437,196,undecided,,,
+437,225,no matrix,congruence,437,certificate
+437,324,no matrix,congruence,437,certificate
+438,64,undecided,,,
+439,100,no matrix,congruence,439,certificate
+439,196,no matrix,congruence,439,certificate
+440,36,undecided,,,
+440,64,undecided,,,
+440,100,undecided,,,
+440,144,undecided,,,
+440,169,undecided,,,
+440,225,undecided,,,
+440,289,no matrix,congruence,55,certificate
+440,324,undecided,,,
+442,64,undecided,,,
+442,100,undecided,,,
+442,144,undecided,,,
+442,196,undecided,,,
+442,225,no matrix,congruence,34,certificate
+442,256,undecided,,,
+442,324,undecided,,,
+444,100,no matrix,congruence,111,certificate
+444,196,undecided,,,
+445,36,no matrix,congruence,89,certificate
+445,144,no matrix,congruence,89,certificate
+446,64,no matrix,congruence,223,certificate
+446,196,no matrix,congruence,223,certificate
+446,256,no matrix,congruence,223,certificate
+447,100,no matrix,congruence,149,certificate
+448,36,undecided,,,
+448,64,undecided,,,
+448,100,undecided,,,
+448,169,undecided,,,
+448,196,undecided,,,
+448,289,undecided,,,
+450,49,undecided,,,
+450,64,undecided,,,
+450,121,undecided,,,
+450,196,undecided,,,
+450,256,undecided,,,
+451,36,undecided,,,
+451,100,undecided,,,
+451,144,no matrix,congruence,41,certificate
+451,196,no matrix,congruence,41,certificate
+451,225,no matrix,congruence,41,certificate
+451,324,no matrix,congruence,41,certificate
+453,100,no matrix,congruence,151,certificate
+453,361,undecided,,,
+454,36,no matrix,congruence,227,certificate
+454,196,no matrix,congruence,227,certificate
+454,324,no matrix,congruence,227,certificate
+455,36,undecided,,,
+455,81,undecided,,,
+455,100,undecided,,,
+455,121,undecided,,,
+455,144,undecided,,,
+455,225,undecided,,,
+455,324,undecided,,,
+456,36,undecided,,,
+456,49,undecided,,,
+456,100,undecided,,,
+456,121,undecided,,,
+456,225,undecided,,,
+456,289,undecided,,,
+458,36,no matrix,congruence,229,certificate
+458,324,no matrix,congruence,229,certificate
+459,361,undecided,,,
+460,36,undecided,,,
+460,64,undecided,,,
+460,144,undecided,,,
+460,256,undecided,,,
+460,324,undecided,,,
+462,36,undecided,,,
+462,81,undecided,,,
+462,144,undecided,,,
+462,225,undecided,,,
+462,324,undecided,,,
+464,36,undecided,,,
+464,100,undecided,,,
+464,196,undecided,,,
+464,225,no matrix,congruence,58,certificate
+465,36,undecided,,,
+465,81,no matrix,congruence,155,certificate
+465,100,undecided,,,
+465,144,undecided,,,
+465,196,undecided,,,
+465,225,undecided,,,
+465,256,undecided,,,
+465,324,no matrix,congruence,31,certificate
+466,64,no matrix,congruence,233,certificate
+466,256,no matrix,congruence,233,certificate
+468,64,undecided,,,
+468,81,undecided,,,
+468,100,undecided,,,
+468,144,undecided,,,
+468,169,undecided,,,
+468,196,undecided,,,
+468,225,undecided,,,
+468,256,undecided,,,
+468,324,undecided,,,
+470,36,no matrix,congruence,235,certificate
+470,64,no matrix,congruence,235,certificate
+470,144,no matrix,congruence,47,certificate
+470,196,no matrix,congruence,235,certificate
+470,256,no matrix,congruence,47,certificate
+470,324,no matrix,congruence,235,certificate
+472,36,undecided,,,
+472,100,no matrix,congruence,59,certificate
+472,196,no matrix,congruence,59,certificate
+472,225,no matrix,congruence,59,certificate
+472,324,no matrix,congruence,59,certificate
+473,225,no matrix,congruence,43,certificate
+474,64,no matrix,congruence,79,certificate
+474,100,no matrix,congruence,79,certificate
+474,256,no matrix,congruence,79,certificate
+475,36,no matrix,congruence,95,certificate
+475,100,undecided,,,
+475,121,undecided,,,
+475,196,undecided,,,
+476,36,undecided,,,
+476,64,undecided,,,
+476,100,undecided,,,
+476,144,undecided,,,
+476,169,undecided,,,
+476,225,no matrix,congruence,34,certificate
+476,324,undecided,,,
+477,100,no matrix,congruence,53,certificate
+477,196,no matrix,congruence,53,certificate
+478,36,no matrix,congruence,239,certificate
+478,64,no matrix,congruence,239,certificate
+478,100,no matrix,congruence,239,certificate
+478,144,no matrix,congruence,239,certificate
+478,225,no matrix,congruence,239,certificate
+478,256,no matrix,congruence,239,certificate
+478,324,no matrix,congruence,239,certificate
+479,36,no matrix,congruence,479,certificate
+479,100,no matrix,congruence,479,certificate
+479,144,no matrix,congruence,479,certificate
+479,196,no matrix,congruence,479,certificate
+479,225,no matrix,congruence,479,certificate
+479,324,no matrix,congruence,479,certificate
+480,49,undecided,,,
+480,81,undecided,,,
+480,100,exists,paper,GSI-R-0023,paper
+480,121,undecided,,,
+480,144,undecided,,,
+480,169,undecided,,,
+480,196,undecided,,,
+480,225,undecided,,,
+480,289,undecided,,,
+480,324,undecided,,,
+480,361,undecided,,,
+483,36,undecided,,,
+483,81,no matrix,congruence,161,certificate
+483,144,undecided,,,
+483,169,undecided,,,
+483,324,undecided,,,
+484,36,undecided,,,
+484,81,undecided,,,
+484,225,undecided,,,
+485,36,no matrix,congruence,97,certificate
+485,144,no matrix,congruence,97,certificate
+486,361,undecided,,,
+488,169,undecided,,,
+490,36,undecided,,,
+490,64,undecided,,,
+490,121,undecided,,,
+490,144,undecided,,,
+490,256,undecided,,,
+491,225,no matrix,congruence,491,certificate
+492,36,undecided,,,
+492,100,no matrix,congruence,123,certificate
+492,144,undecided,,,
+492,225,no matrix,congruence,41,certificate
+493,36,undecided,,,
+493,100,undecided,,,
+493,144,undecided,,,
+493,196,undecided,,,
+493,225,undecided,,,
+493,324,no matrix,congruence,29,certificate
+494,64,no matrix,congruence,247,certificate
+494,100,undecided,,,
+494,121,undecided,,,
+494,144,undecided,,,
+494,196,undecided,,,
+494,225,undecided,,,
+494,256,no matrix,congruence,247,certificate
+494,324,undecided,,,
+495,36,undecided,,,
+495,81,undecided,,,
+495,100,undecided,,,
+495,144,undecided,,,
+495,196,undecided,,,
+495,225,undecided,,,
+495,324,undecided,,,
+496,36,undecided,,,
+496,144,undecided,,,
+496,196,undecided,,,
+496,225,undecided,,,
+496,256,undecided,,,
+497,36,no matrix,congruence,497,certificate
+497,144,no matrix,congruence,71,certificate
+497,225,undecided,,,
+497,324,no matrix,congruence,71,certificate
+498,36,undecided,,,
+498,81,no matrix,congruence,83,certificate
+498,196,no matrix,congruence,83,certificate
+498,324,no matrix,congruence,83,certificate
+501,36,no matrix,congruence,167,certificate
+501,81,no matrix,congruence,167,certificate
+501,144,no matrix,congruence,167,certificate
+501,196,no matrix,congruence,167,certificate
+501,324,no matrix,congruence,167,certificate
+502,36,no matrix,congruence,251,certificate
+502,100,no matrix,congruence,251,certificate
+502,196,no matrix,congruence,251,certificate
+502,225,no matrix,congruence,251,certificate
+502,324,no matrix,congruence,251,certificate
+503,36,no matrix,congruence,503,certificate
+503,144,no matrix,congruence,503,certificate
+503,196,no matrix,congruence,503,certificate
+503,324,no matrix,congruence,503,certificate
+504,36,undecided,,,
+504,121,undecided,,,
+504,144,undecided,,,
+504,169,undecided,,,
+504,196,undecided,,,
+506,36,undecided,,,
+506,64,no matrix,congruence,253,certificate
+506,100,no matrix,congruence,253,certificate
+506,144,undecided,,,
+506,225,no matrix,congruence,46,certificate
+506,256,no matrix,congruence,253,certificate
+506,324,no matrix,congruence,253,certificate
+507,36,undecided,,,
+507,81,undecided,,,
+508,64,undecided,,,
+508,361,undecided,,,
+510,36,undecided,,,
+510,64,undecided,,,
+510,81,undecided,,,
+510,100,undecided,,,
+510,121,undecided,,,
+510,144,undecided,,,
+510,196,undecided,,,
+510,225,undecided,,,
+510,256,undecided,,,
+510,324,undecided,,,
+511,36,undecided,,,
+511,100,no matrix,congruence,73,certificate
+511,144,no matrix,congruence,73,certificate
+511,225,no matrix,congruence,73,certificate
+512,289,undecided,,,
+513,49,undecided,,,
+513,121,undecided,,,
+515,36,no matrix,congruence,103,certificate
+515,144,no matrix,congruence,103,certificate
+515,196,no matrix,congruence,103,certificate
+516,121,undecided,,,
+517,36,no matrix,congruence,517,certificate
+517,100,no matrix,congruence,517,certificate
+517,144,no matrix,congruence,517,certificate
+517,196,no matrix,congruence,517,certificate
+517,225,no matrix,congruence,47,certificate
+517,324,no matrix,congruence,517,certificate
+518,64,no matrix,congruence,259,certificate
+518,100,undecided,,,
+518,196,undecided,,,
+520,81,undecided,,,
+520,100,undecided,,,
+520,121,undecided,,,
+520,225,undecided,,,
+520,289,undecided,,,
+520,324,undecided,,,
+520,361,undecided,,,
+522,49,undecided,,,
+522,64,no matrix,congruence,87,certificate
+522,256,undecided,,,
+523,361,undecided,,,
+524,36,no matrix,congruence,131,certificate
+524,100,no matrix,congruence,131,certificate
+524,196,no matrix,congruence,131,certificate
+524,225,no matrix,congruence,131,certificate
+524,324,no matrix,congruence,131,certificate
+525,36,undecided,,,
+525,81,undecided,,,
+525,121,undecided,,,
+525,144,undecided,,,
+525,169,undecided,,,
+526,36,no matrix,congruence,263,certificate
+526,64,no matrix,congruence,263,certificate
+526,144,no matrix,congruence,263,certificate
+526,256,no matrix,congruence,263,certificate
+526,324,no matrix,congruence,263,certificate
+527,36,undecided,,,
+527,100,undecided,,,
+527,144,no matrix,congruence,527,certificate
+527,196,no matrix,congruence,527,certificate
+527,225,undecided,,,
+527,324,no matrix,congruence,31,certificate
+528,81,undecided,,,
+528,169,undecided,,,
+528,225,undecided,,,
+528,324,undecided,,,
+531,81,undecided,,,
+531,225,no matrix,congruence,59,certificate
+532,64,undecided,,,
+532,100,undecided,,,
+532,121,undecided,,,
+532,196,undecided,,,
+532,289,undecided,,,
+534,64,undecided,,,
+534,256,no matrix,congruence,267,certificate
+535,36,no matrix,congruence,107,certificate
+535,144,no matrix,congruence,107,certificate
+535,324,no matrix,congruence,107,certificate
+537,81,no matrix,congruence,179,certificate
+537,225,no matrix,congruence,179,certificate
+538,100,no matrix,congruence,269,certificate
+539,36,undecided,,,
+540,36,undecided,,,
+540,64,undecided,,,
+540,144,undecided,,,
+540,169,undecided,,,
+540,196,undecided,,,
+540,361,undecided,,,
+541,225,no matrix,congruence,541,certificate
+542,64,no matrix,congruence,271,certificate
+542,100,no matrix,congruence,271,certificate
+542,196,no matrix,congruence,271,certificate
+542,256,no matrix,congruence,271,certificate
+543,36,no matrix,congruence,181,certificate
+543,81,no matrix,congruence,181,certificate
+543,100,no matrix,congruence,181,certificate
+543,225,undecided,,,
+543,324,no matrix,congruence,181,certificate
+544,36,undecided,,,
+544,100,undecided,,,
+544,169,undecided,,,
+544,196,undecided,,,
+544,225,undecided,,,
+544,289,undecided,,,
+544,324,undecided,,,
+545,225,no matrix,congruence,109,certificate
+546,81,undecided,,,
+546,100,undecided,,,
+546,121,undecided,,,
+546,225,undecided,,,
+546,256,undecided,,,
+549,196,no matrix,congruence,61,certificate
+550,36,undecided,,,
+550,64,no matrix,congruence,275,certificate
+550,100,undecided,,,
+550,144,undecided,,,
+550,196,undecided,,,
+550,225,undecided,,,
+550,256,no matrix,congruence,275,certificate
+550,324,undecided,,,
+551,36,no matrix,congruence,551,certificate
+551,100,no matrix,congruence,551,certificate
+551,144,no matrix,congruence,551,certificate
+551,196,undecided,,,
+551,225,no matrix,congruence,551,certificate
+551,324,no matrix,congruence,551,certificate
+552,36,undecided,,,
+552,64,undecided,,,
+552,81,undecided,,,
+552,144,undecided,,,
+552,169,undecided,,,
+552,256,undecided,,,
+552,324,undecided,,,
+554,36,no matrix,congruence,277,certificate
+554,324,no matrix,congruence,277,certificate
+555,36,no matrix,congruence,185,certificate
+555,81,undecided,,,
+555,100,no matrix,congruence,111,certificate
+555,196,no matrix,congruence,185,certificate
+555,225,undecided,,,
+555,324,no matrix,congruence,37,certificate
+556,100,no matrix,congruence,139,certificate
+556,196,no matrix,congruence,139,certificate
+558,196,undecided,,,
+558,256,undecided,,,
+558,361,no matrix,congruence,31,certificate
+559,36,undecided,,,
+559,100,no matrix,congruence,559,certificate
+559,144,undecided,,,
+559,169,undecided,,,
+559,196,no matrix,congruence,43,certificate
+559,225,no matrix,congruence,43,certificate
+559,324,no matrix,congruence,43,certificate
+560,36,undecided,,,
+560,64,undecided,,,
+560,81,undecided,,,
+560,100,undecided,,,
+560,121,undecided,,,
+560,144,undecided,,,
+560,169,undecided,,,
+560,196,undecided,,,
+560,225,undecided,,,
+560,289,undecided,,,
+560,324,undecided,,,
+561,36,undecided,,,
+561,81,undecided,,,
+561,100,undecided,,,
+561,144,undecided,,,
+561,169,undecided,,,
+561,196,undecided,,,
+561,225,no matrix,congruence,187,certificate
+561,324,undecided,,,
+564,36,undecided,,,
+564,64,no matrix,congruence,141,certificate
+564,81,no matrix,congruence,94,certificate
+564,144,undecided,,,
+564,196,no matrix,congruence,141,certificate
+564,256,no matrix,congruence,47,certificate
+564,324,undecided,,,
+566,196,no matrix,congruence,283,certificate
+567,361,undecided,,,
+568,36,undecided,,,
+568,64,undecided,,,
+568,144,no matrix,congruence,71,certificate
+568,225,undecided,,,
+568,256,no matrix,congruence,71,certificate
+568,324,no matrix,congruence,71,certificate
+570,36,undecided,,,
+570,49,undecided,,,
+570,64,no matrix,congruence,95,certificate
+570,81,no matrix,congruence,95,certificate
+570,100,undecided,,,
+570,121,undecided,,,
+570,144,undecided,,,
+570,225,undecided,,,
+570,324,undecided,,,
+572,64,no matrix,congruence,143,certificate
+572,100,undecided,,,
+572,144,undecided,,,
+572,196,no matrix,congruence,143,certificate
+572,225,undecided,,,
+572,256,no matrix,congruence,143,certificate
+572,324,undecided,,,
+573,36,no matrix,congruence,191,certificate
+573,81,no matrix,congruence,191,certificate
+573,100,no matrix,congruence,191,certificate
+573,144,no matrix,congruence,191,certificate
+573,225,no matrix,congruence,191,certificate
+573,324,no matrix,congruence,191,certificate
+574,36,undecided,,,
+574,64,no matrix,congruence,287,certificate
+574,100,no matrix,congruence,287,certificate
+574,144,undecided,,,
+574,225,no matrix,congruence,41,certificate
+575,36,undecided,,,
+575,144,no matrix,congruence,575,certificate
+575,196,undecided,,,
+576,49,undecided,,,
+576,81,undecided,,,
+576,121,undecided,,,
+576,169,undecided,,,
+576,289,undecided,,,
+576,361,undecided,,,
+580,196,undecided,,,
+581,36,no matrix,congruence,581,certificate
+581,144,no matrix,congruence,83,certificate
+581,196,no matrix,congruence,83,certificate
+581,324,no matrix,congruence,83,certificate
+583,36,no matrix,congruence,583,certificate
+583,100,no matrix,congruence,583,certificate
+583,144,no matrix,congruence,53,certificate
+583,225,no matrix,congruence,53,certificate
+583,324,no matrix,congruence,53,certificate
+584,36,undecided,,,
+584,64,undecided,,,
+584,144,no matrix,congruence,73,certificate
+585,36,undecided,,,
+585,81,undecided,,,
+585,100,undecided,,,
+585,121,undecided,,,
+585,144,undecided,,,
+585,169,undecided,,,
+585,196,no matrix,congruence,65,certificate
+585,225,undecided,,,
+585,324,undecided,,,
+585,361,undecided,,,
+588,256,undecided,,,
+589,100,undecided,,,
+589,196,undecided,,,
+590,36,no matrix,congruence,295,certificate
+590,64,no matrix,congruence,295,certificate
+590,100,undecided,,,
+590,144,no matrix,congruence,59,certificate
+590,196,no matrix,congruence,59,certificate
+590,225,no matrix,congruence,59,certificate
+590,324,no matrix,congruence,59,certificate
+592,36,undecided,,,
+592,100,undecided,,,
+592,196,undecided,,,
+592,225,no matrix,congruence,74,certificate
+594,36,undecided,,,
+594,81,undecided,,,
+594,196,undecided,,,
+594,361,undecided,,,
+595,36,undecided,,,
+595,100,undecided,,,
+595,144,undecided,,,
+595,196,undecided,,,
+595,225,undecided,,,
+595,324,undecided,,,
+596,100,no matrix,congruence,149,certificate
+597,100,no matrix,congruence,199,certificate
+597,196,no matrix,congruence,199,certificate
+598,64,no matrix,congruence,299,certificate
+598,100,undecided,,,
+598,144,undecided,,,
+598,169,undecided,,,
+598,196,no matrix,congruence,299,certificate
+598,225,no matrix,congruence,46,certificate
+598,256,no matrix,congruence,299,certificate
+598,324,undecided,,,
+599,36,no matrix,congruence,599,certificate
+599,100,no matrix,congruence,599,certificate
+599,144,no matrix,congruence,599,certificate
+599,225,no matrix,congruence,599,certificate
+599,324,no matrix,congruence,599,certificate
+600,36,undecided,,,
+600,49,undecided,,,
+600,100,exists,paper,GSI-R-0023,paper
+600,121,undecided,,,
+600,144,undecided,,,
+600,196,undecided,,,
+600,225,undecided,,,
+602,64,no matrix,congruence,301,certificate
+604,64,no matrix,congruence,151,certificate
+604,100,no matrix,congruence,151,certificate
+604,256,undecided,,,
+604,361,undecided,,,
+605,36,undecided,,,
+605,81,undecided,,,
+605,144,no matrix,congruence,121,certificate
+605,225,undecided,,,
+605,324,no matrix,congruence,605,certificate
+606,100,no matrix,congruence,101,certificate
+607,196,no matrix,congruence,607,certificate
+608,36,undecided,,,
+608,49,undecided,,,
+608,100,undecided,,,
+608,121,undecided,,,
+608,196,undecided,,,
+608,225,undecided,,,
+608,289,undecided,,,
+609,36,undecided,,,
+609,49,undecided,,,
+609,81,no matrix,congruence,203,certificate
+609,144,no matrix,congruence,203,certificate
+609,289,undecided,,,
+609,324,undecided,,,
+610,36,no matrix,congruence,305,certificate
+610,169,undecided,,,
+611,36,no matrix,congruence,611,certificate
+611,100,no matrix,congruence,611,certificate
+611,144,no matrix,congruence,611,certificate
+611,196,no matrix,congruence,611,certificate
+611,225,no matrix,congruence,47,certificate
+611,324,no matrix,congruence,611,certificate
+612,36,undecided,,,
+612,64,undecided,,,
+612,100,undecided,,,
+612,144,undecided,,,
+612,169,undecided,,,
+612,196,undecided,,,
+612,225,undecided,,,
+612,256,undecided,,,
+614,196,no matrix,congruence,307,certificate
+614,289,undecided,,,
+615,36,no matrix,congruence,205,certificate
+615,81,undecided,,,
+615,100,no matrix,congruence,123,certificate
+615,196,no matrix,congruence,205,certificate
+615,225,undecided,,,
+615,324,no matrix,congruence,41,certificate
+616,36,undecided,,,
+616,64,undecided,,,
+616,100,undecided,,,
+616,144,undecided,,,
+616,225,undecided,,,
+616,324,undecided,,,
+618,64,no matrix,congruence,103,certificate
+618,196,no matrix,congruence,103,certificate
+618,256,no matrix,congruence,103,certificate
+620,36,undecided,,,
+620,144,undecided,,,
+620,196,undecided,,,
+620,225,undecided,,,
+620,256,undecided,,,
+620,361,undecided,,,
+621,36,undecided,,,
+621,81,undecided,,,
+622,36,no matrix,congruence,311,certificate
+622,64,no matrix,congruence,311,certificate
+622,100,no matrix,congruence,311,certificate
+622,144,no matrix,congruence,311,certificate
+622,196,no matrix,congruence,311,certificate
+622,225,no matrix,congruence,311,certificate
+622,256,no matrix,congruence,311,certificate
+622,324,no matrix,congruence,311,certificate
+623,36,no matrix,congruence,623,certificate
+623,100,no matrix,congruence,89,certificate
+623,144,no matrix,congruence,89,certificate
+623,225,no matrix,congruence,89,certificate
+624,49,undecided,,,
+624,81,undecided,,,
+624,100,undecided,,,
+624,121,undecided,,,
+624,144,undecided,,,
+624,169,undecided,,,
+624,196,undecided,,,
+624,225,undecided,,,
+624,361,undecided,,,
+626,36,no matrix,congruence,313,certificate
+626,324,no matrix,congruence,313,certificate
+627,49,undecided,,,
+627,81,no matrix,congruence,209,certificate
+627,225,undecided,,,
+629,36,undecided,,,
+629,100,undecided,,,
+629,144,undecided,,,
+629,196,undecided,,,
+629,225,no matrix,congruence,629,certificate
+629,324,no matrix,congruence,37,certificate
+630,36,undecided,,,
+630,81,undecided,,,
+630,121,undecided,,,
+630,144,undecided,,,
+630,169,undecided,,,
+630,196,undecided,,,
+630,256,undecided,,,
+630,324,undecided,,,
+631,100,undecided,,,
+632,64,undecided,,,
+632,100,no matrix,congruence,79,certificate
+632,256,no matrix,congruence,79,certificate
+635,36,no matrix,congruence,127,certificate
+635,144,no matrix,congruence,127,certificate
+635,361,undecided,,,
+636,36,undecided,,,
+636,100,no matrix,congruence,159,certificate
+636,144,undecided,,,
+636,169,undecided,,,
+636,225,no matrix,congruence,53,certificate
+637,36,undecided,,,
+637,100,undecided,,,
+638,36,no matrix,congruence,319,certificate
+638,64,no matrix,congruence,319,certificate
+638,100,undecided,,,
+638,144,no matrix,congruence,319,certificate
+638,196,undecided,,,
+638,225,no matrix,congruence,58,certificate
+638,256,no matrix,congruence,319,certificate
+638,324,undecided,,,
+639,36,undecided,,,
+639,81,undecided,,,
+639,100,undecided,,,
+639,144,no matrix,congruence,71,certificate
+639,196,no matrix,congruence,71,certificate
+639,225,undecided,,,
+639,324,no matrix,congruence,71,certificate
+640,36,undecided,,,
+640,49,undecided,,,
+640,81,undecided,,,
+640,121,undecided,,,
+640,169,undecided,,,
+640,196,undecided,,,
+640,289,undecided,,,
+642,36,undecided,,,
+642,81,no matrix,congruence,107,certificate
+642,324,no matrix,congruence,107,certificate
+644,36,undecided,,,
+644,64,undecided,,,
+644,144,undecided,,,
+644,169,undecided,,,
+644,256,undecided,,,
+644,324,undecided,,,
+645,36,undecided,,,
+645,81,no matrix,congruence,215,certificate
+645,121,undecided,,,
+645,144,no matrix,congruence,215,certificate
+645,196,no matrix,congruence,129,certificate
+645,324,no matrix,congruence,43,certificate
+646,36,no matrix,congruence,323,certificate
+646,64,no matrix,congruence,323,certificate
+646,100,undecided,,,
+646,144,undecided,,,
+646,196,undecided,,,
+646,225,no matrix,congruence,323,certificate
+646,256,no matrix,congruence,323,certificate
+646,289,undecided,,,
+646,324,undecided,,,
+647,36,no matrix,congruence,647,certificate
+647,144,no matrix,congruence,647,certificate
+647,196,no matrix,congruence,647,certificate
+647,324,no matrix,congruence,647,certificate
+648,36,undecided,,,
+649,225,no matrix,congruence,59,certificate
+650,121,undecided,,,
+650,324,undecided,,,
+651,100,undecided,,,
+651,196,undecided,,,
+654,36,undecided,,,
+654,81,no matrix,congruence,109,certificate
+654,100,no matrix,congruence,109,certificate
+654,144,no matrix,congruence,109,certificate
+654,196,no matrix,congruence,109,certificate
+654,225,no matrix,congruence,109,certificate
+654,324,no matrix,congruence,109,certificate
+655,36,no matrix,congruence,131,certificate
+655,100,no matrix,congruence,131,certificate
+655,144,no matrix,congruence,131,certificate
+655,196,no matrix,congruence,131,certificate
+655,225,no matrix,congruence,131,certificate
+655,324,no matrix,congruence,131,certificate
+656,36,undecided,,,
+656,100,undecided,,,
+656,196,undecided,,,
+656,225,no matrix,congruence,82,certificate
+657,100,no matrix,congruence,73,certificate
+657,196,no matrix,congruence,73,certificate
+658,36,no matrix,congruence,329,certificate
+658,64,no matrix,congruence,329,certificate
+658,144,no matrix,congruence,329,certificate
+658,196,undecided,,,
+658,256,no matrix,congruence,47,certificate
+658,324,no matrix,congruence,329,certificate
+659,225,no matrix,congruence,659,certificate
+660,36,undecided,,,
+660,49,undecided,,,
+660,64,undecided,,,
+660,81,undecided,,,
+660,144,undecided,,,
+660,169,undecided,,,
+660,196,undecided,,,
+660,225,undecided,,,
+660,324,undecided,,,
+662,100,no matrix,congruence,331,certificate
+663,36,undecided,,,
+663,81,undecided,,,
+663,100,undecided,,,
+663,144,undecided,,,
+663,196,undecided,,,
+663,225,undecided,,,
+663,324,undecided,,,
+664,36,undecided,,,
+664,196,no matrix,congruence,83,certificate
+664,324,no matrix,congruence,83,certificate
+665,36,undecided,,,
+665,100,undecided,,,
+665,144,no matrix,congruence,133,certificate
+665,196,undecided,,,
+665,225,undecided,,,
+666,64,no matrix,congruence,111,certificate
+666,100,no matrix,congruence,111,certificate
+666,196,undecided,,,
+666,256,no matrix,congruence,111,certificate
+667,36,no matrix,congruence,667,certificate
+667,144,no matrix,congruence,667,certificate
+667,196,no matrix,congruence,667,certificate
+667,324,no matrix,congruence,667,certificate
+668,36,no matrix,congruence,167,certificate
+668,64,no matrix,congruence,167,certificate
+668,144,no matrix,congruence,167,certificate
+668,196,no matrix,congruence,167,certificate
+668,256,no matrix,congruence,167,certificate
+668,324,no matrix,congruence,167,certificate
+669,196,no matrix,congruence,223,certificate
+670,36,no matrix,congruence,335,certificate
+670,64,no matrix,congruence,335,certificate
+670,144,no matrix,congruence,67,certificate
+671,36,undecided,,,
+671,81,undecided,,,
+671,100,undecided,,,
+671,144,no matrix,congruence,61,certificate
+671,169,undecided,,,
+671,196,no matrix,congruence,61,certificate
+671,225,no matrix,congruence,61,certificate
+671,324,no matrix,congruence,61,certificate
+672,81,undecided,,,
+672,100,undecided,,,
+672,121,undecided,,,
+672,169,undecided,,,
+672,196,undecided,,,
+672,225,undecided,,,
+672,324,undecided,,,
+672,361,undecided,,,
+674,64,no matrix,congruence,337,certificate
+674,256,no matrix,congruence,337,certificate
+679,36,no matrix,congruence,679,certificate
+679,100,no matrix,congruence,97,certificate
+679,144,no matrix,congruence,97,certificate
+679,225,no matrix,congruence,97,certificate
+680,36,undecided,,,
+680,64,undecided,,,
+680,100,undecided,,,
+680,121,undecided,,,
+680,144,undecided,,,
+680,196,undecided,,,
+680,225,undecided,,,
+680,324,undecided,,,
+680,361,undecided,,,
+681,81,no matrix,congruence,227,certificate
+682,36,undecided,,,
+682,144,undecided,,,
+682,196,undecided,,,
+682,225,undecided,,,
+682,324,undecided,,,
+684,49,undecided,,,
+684,100,undecided,,,
+684,121,undecided,,,
+684,169,undecided,,,
+684,289,undecided,,,
+686,64,no matrix,congruence,343,certificate
+686,256,no matrix,congruence,343,certificate
+687,36,no matrix,congruence,229,certificate
+687,81,no matrix,congruence,229,certificate
+687,324,no matrix,congruence,229,certificate
+688,36,undecided,,,
+688,100,undecided,,,
+688,225,no matrix,congruence,86,certificate
+688,289,undecided,,,
+689,169,undecided,,,
+690,36,undecided,,,
+690,64,undecided,,,
+690,81,undecided,,,
+690,144,undecided,,,
+690,169,undecided,,,
+690,196,undecided,,,
+690,256,undecided,,,
+690,324,undecided,,,
+693,36,undecided,,,
+693,81,undecided,,,
+693,100,undecided,,,
+693,144,undecided,,,
+693,196,undecided,,,
+693,225,undecided,,,
+693,324,undecided,,,
+694,36,no matrix,congruence,347,certificate
+694,324,no matrix,congruence,347,certificate
+695,36,no matrix,congruence,139,certificate
+695,100,no matrix,congruence,139,certificate
+695,144,no matrix,congruence,139,certificate
+695,196,no matrix,congruence,139,certificate
+695,225,no matrix,congruence,139,certificate
+696,36,undecided,,,
+696,49,undecided,,,
+696,144,undecided,,,
+697,36,no matrix,congruence,697,certificate
+697,100,undecided,,,
+697,144,no matrix,congruence,697,certificate
+697,196,no matrix,congruence,697,certificate
+697,225,undecided,,,
+697,324,no matrix,congruence,41,certificate
+700,36,undecided,,,
+700,64,undecided,,,
+700,121,undecided,,,
+700,144,undecided,,,
+700,169,undecided,,,
+700,324,undecided,,,
+702,64,no matrix,congruence,351,certificate
+702,81,undecided,,,
+702,100,undecided,,,
+702,144,undecided,,,
+702,169,undecided,,,
+702,196,undecided,,,
+702,225,undecided,,,
+702,256,no matrix,congruence,351,certificate
+702,324,undecided,,,
+702,361,undecided,,,
+703,100,undecided,,,
+703,121,undecided,,,
+703,196,undecided,,,
+704,36,undecided,,,
+704,169,undecided,,,
+704,196,undecided,,,
+704,289,undecided,,,
+705,36,no matrix,congruence,235,certificate
+705,81,no matrix,congruence,235,certificate
+705,144,no matrix,congruence,235,certificate
+705,196,no matrix,congruence,235,certificate
+705,324,undecided,,,
+707,36,no matrix,congruence,707,certificate
+707,100,no matrix,congruence,101,certificate
+707,144,no matrix,congruence,101,certificate
+707,225,no matrix,congruence,101,certificate
+708,36,undecided,,,
+708,81,no matrix,congruence,118,certificate
+708,100,no matrix,congruence,177,certificate
+708,196,no matrix,congruence,59,certificate
+708,225,no matrix,congruence,59,certificate
+708,324,no matrix,congruence,59,certificate
+710,36,no matrix,congruence,355,certificate
+710,64,no matrix,congruence,355,certificate
+710,144,no matrix,congruence,71,certificate
+710,225,undecided,,,
+710,256,no matrix,congruence,71,certificate
+710,324,no matrix,congruence,71,certificate
+711,100,no matrix,congruence,79,certificate
+711,196,no matrix,congruence,79,certificate
+712,36,undecided,,,
+712,64,undecided,,,
+712,144,no matrix,congruence,89,certificate
+712,256,undecided,,,
+713,36,undecided,,,
+713,100,undecided,,,
+713,144,no matrix,congruence,713,certificate
+713,196,no matrix,congruence,713,certificate
+713,225,undecided,,,
+713,324,no matrix,congruence,713,certificate
+714,36,undecided,,,
+714,81,no matrix,congruence,119,certificate
+714,100,undecided,,,
+714,144,undecided,,,
+714,169,undecided,,,
+714,225,undecided,,,
+714,256,undecided,,,
+714,324,undecided,,,
+714,361,undecided,,,
+715,36,undecided,,,
+715,100,undecided,,,
+715,144,undecided,,,
+715,196,no matrix,congruence,65,certificate
+715,225,undecided,,,
+715,324,undecided,,,
+716,36,no matrix,congruence,179,certificate
+716,100,no matrix,congruence,179,certificate
+716,225,no matrix,congruence,179,certificate
+716,324,no matrix,congruence,179,certificate
+717,36,no matrix,congruence,239,certificate
+717,81,no matrix,congruence,239,certificate
+717,100,no matrix,congruence,239,certificate
+717,144,no matrix,congruence,239,certificate
+717,225,no matrix,congruence,239,certificate
+717,324,no matrix,congruence,239,certificate
+718,36,no matrix,congruence,359,certificate
+718,64,no matrix,congruence,359,certificate
+718,100,no matrix,congruence,359,certificate
+718,144,no matrix,congruence,359,certificate
+718,225,no matrix,congruence,359,certificate
+718,256,no matrix,congruence,359,certificate
+718,324,no matrix,congruence,359,certificate
+719,36,no matrix,congruence,719,certificate
+719,100,no matrix,congruence,719,certificate
+719,144,no matrix,congruence,719,certificate
+719,196,no matrix,congruence,719,certificate
+719,225,no matrix,congruence,719,certificate
+719,324,no matrix,congruence,719,certificate
+720,49,undecided,,,
+720,64,undecided,,,
+720,81,undecided,,,
+720,100,exists,paper,GSI-R-0023,paper
+720,121,undecided,,,
+720,144,undecided,,,
+720,169,undecided,,,
+720,196,undecided,,,
+720,225,undecided,,,
+720,289,undecided,,,
+720,324,undecided,,,
+720,361,undecided,,,
+721,196,no matrix,congruence,103,certificate
+724,36,no matrix,congruence,181,certificate
+724,100,no matrix,congruence,181,certificate
+724,225,undecided,,,
+724,324,no matrix,congruence,181,certificate
+726,36,undecided,,,
+726,81,undecided,,,
+726,225,undecided,,,
+727,196,no matrix,congruence,727,certificate
+728,64,undecided,,,
+728,100,undecided,,,
+728,121,undecided,,,
+728,196,undecided,,,
+728,225,undecided,,,
+728,361,undecided,,,
+730,64,undecided,,,
+731,36,undecided,,,
+731,100,no matrix,congruence,731,certificate
+731,144,no matrix,congruence,731,certificate
+731,196,undecided,,,
+731,225,no matrix,congruence,731,certificate
+731,289,undecided,,,
+731,324,no matrix,congruence,43,certificate
+732,169,undecided,,,
+734,64,no matrix,congruence,367,certificate
+734,196,no matrix,congruence,367,certificate
+734,256,no matrix,congruence,367,certificate
+735,36,undecided,,,
+735,81,undecided,,,
+735,144,undecided,,,
+735,169,undecided,,,
+736,36,undecided,,,
+736,64,undecided,,,
+736,100,undecided,,,
+736,144,undecided,,,
+736,225,undecided,,,
+736,256,undecided,,,
+736,324,undecided,,,
+737,225,no matrix,congruence,67,certificate
+738,64,no matrix,congruence,369,certificate
+738,100,no matrix,congruence,123,certificate
+738,196,undecided,,,
+738,256,no matrix,congruence,123,certificate
+740,36,no matrix,congruence,185,certificate
+740,196,undecided,,,
+741,36,undecided,,,
+741,49,undecided,,,
+741,81,undecided,,,
+741,100,undecided,,,
+741,121,undecided,,,
+741,144,undecided,,,
+741,196,undecided,,,
+741,225,undecided,,,
+741,289,undecided,,,
+741,324,undecided,,,
+742,36,no matrix,congruence,371,certificate
+742,64,no matrix,congruence,371,certificate
+742,100,no matrix,congruence,371,certificate
+742,144,no matrix,congruence,371,certificate
+742,225,no matrix,congruence,53,certificate
+743,36,no matrix,congruence,743,certificate
+743,144,no matrix,congruence,743,certificate
+743,324,no matrix,congruence,743,certificate
+744,36,undecided,,,
+744,196,undecided,,,
+744,256,undecided,,,
+744,361,undecided,,,
+747,81,undecided,,,
+748,36,undecided,,,
+748,64,undecided,,,
+748,100,undecided,,,
+748,144,undecided,,,
+748,169,undecided,,,
+748,196,undecided,,,
+748,225,no matrix,congruence,187,certificate
+748,256,undecided,,,
+748,324,undecided,,,
+749,36,no matrix,congruence,749,certificate
+749,144,no matrix,congruence,107,certificate
+749,324,no matrix,congruence,107,certificate
+750,121,undecided,,,
+751,100,no matrix,congruence,751,certificate
+752,36,undecided,,,
+752,64,undecided,,,
+752,100,undecided,,,
+752,144,undecided,,,
+752,196,undecided,,,
+752,225,no matrix,congruence,94,certificate
+752,256,undecided,,,
+752,324,undecided,,,
+753,81,no matrix,congruence,251,certificate
+753,225,no matrix,congruence,251,certificate
+754,100,no matrix,congruence,377,certificate
+754,196,no matrix,congruence,377,certificate
+754,225,no matrix,congruence,58,certificate
+754,324,no matrix,congruence,377,certificate
+755,36,no matrix,congruence,151,certificate
+755,100,undecided,,,
+755,144,no matrix,congruence,151,certificate
+755,225,no matrix,congruence,151,certificate
+755,361,undecided,,,
+756,169,undecided,,,
+756,196,undecided,,,
+756,361,undecided,,,
+757,81,undecided,,,
+758,100,no matrix,congruence,379,certificate
+759,36,undecided,,,
+759,81,undecided,,,
+759,100,no matrix,congruence,253,certificate
+759,144,undecided,,,
+759,225,no matrix,congruence,253,certificate
+759,324,no matrix,congruence,253,certificate
+760,36,undecided,,,
+760,49,undecided,,,
+760,64,undecided,,,
+760,100,undecided,,,
+760,121,undecided,,,
+760,144,undecided,,,
+760,169,no matrix,congruence,95,certificate
+760,196,undecided,,,
+760,225,undecided,,,
+760,289,undecided,,,
+760,324,undecided,,,
+762,64,undecided,,,
+762,361,undecided,,,
+763,36,undecided,,,
+763,100,no matrix,congruence,109,certificate
+763,144,no matrix,congruence,109,certificate
+763,196,no matrix,congruence,109,certificate
+763,225,no matrix,congruence,109,certificate
+763,324,no matrix,congruence,109,certificate
+764,36,no matrix,congruence,191,certificate
+764,64,no matrix,congruence,191,certificate
+764,100,no matrix,congruence,191,certificate
+764,144,no matrix,congruence,191,certificate
+764,225,no matrix,congruence,382,certificate
+764,256,no matrix,congruence,191,certificate
+764,324,no matrix,congruence,191,certificate
+765,36,undecided,,,
+765,81,undecided,,,
+765,100,undecided,,,
+765,121,undecided,,,
+765,144,undecided,,,
+765,196,undecided,,,
+765,225,undecided,,,
+765,256,undecided,,,
+765,324,undecided,,,
+765,361,undecided,,,
+766,36,no matrix,congruence,383,certificate
+766,64,no matrix,congruence,383,certificate
+766,144,no matrix,congruence,383,certificate
+766,196,no matrix,congruence,383,certificate
+766,256,no matrix,congruence,383,certificate
+766,324,no matrix,congruence,383,certificate
+767,36,no matrix,congruence,767,certificate
+767,100,no matrix,congruence,767,certificate
+767,144,no matrix,congruence,767,certificate
+767,196,no matrix,congruence,59,certificate
+767,225,no matrix,congruence,59,certificate
+767,324,no matrix,congruence,59,certificate
+768,49,undecided,,,
+768,81,undecided,,,
+768,169,undecided,,,
+768,361,undecided,,,
+770,36,undecided,,,
+770,64,undecided,,,
+770,100,undecided,,,
+770,144,undecided,,,
+770,196,undecided,,,
+770,225,undecided,,,
+770,256,undecided,,,
+770,324,undecided,,,
+774,49,undecided,,,
+774,196,undecided,,,
+774,289,no matrix,congruence,387,certificate
+775,36,undecided,,,
+775,100,undecided,,,
+775,144,undecided,,,
+775,196,undecided,,,
+775,225,undecided,,,
+775,256,undecided,,,
+775,324,undecided,,,
+776,36,undecided,,,
+777,100,no matrix,congruence,111,certificate
+777,196,undecided,,,
+778,100,no matrix,congruence,389,certificate
+778,196,no matrix,congruence,389,certificate
+779,36,undecided,,,
+779,100,no matrix,congruence,779,certificate
+779,144,undecided,,,
+779,196,undecided,,,
+779,225,undecided,,,
+779,324,undecided,,,
+780,81,undecided,,,
+780,100,undecided,,,
+780,121,undecided,,,
+780,144,undecided,,,
+780,225,undecided,,,
+780,324,undecided,,,
+780,361,undecided,,,
+781,36,undecided,,,
+781,100,undecided,,,
+781,144,no matrix,congruence,71,certificate
+781,225,undecided,,,
+781,324,no matrix,congruence,71,certificate
+782,36,no matrix,congruence,391,certificate
+782,64,undecided,,,
+782,100,undecided,,,
+782,144,no matrix,congruence,391,certificate
+782,196,undecided,,,
+782,225,no matrix,congruence,391,certificate
+782,256,no matrix,congruence,391,certificate
+782,324,no matrix,congruence,391,certificate
+783,289,undecided,,,
+784,36,undecided,,,
+784,64,undecided,,,
+784,100,undecided,,,
+784,256,undecided,,,
+786,36,undecided,,,
+786,81,no matrix,congruence,131,certificate
+786,100,no matrix,congruence,131,certificate
+786,196,no matrix,congruence,131,certificate
+786,225,no matrix,congruence,131,certificate
+786,324,no matrix,congruence,131,certificate
+789,36,no matrix,congruence,263,certificate
+789,81,no matrix,congruence,263,certificate
+789,144,no matrix,congruence,263,certificate
+789,324,no matrix,congruence,263,certificate
+790,36,no matrix,congruence,395,certificate
+790,64,no matrix,congruence,395,certificate
+790,100,undecided,,,
+790,144,no matrix,congruence,79,certificate
+790,225,no matrix,congruence,79,certificate
+790,256,no matrix,congruence,79,certificate
+791,36,no matrix,congruence,791,certificate
+791,100,no matrix,congruence,113,certificate
+791,144,no matrix,congruence,113,certificate
+791,225,no matrix,congruence,113,certificate
+792,36,undecided,,,
+792,49,undecided,,,
+792,81,undecided,,,
+792,169,undecided,,,
+792,196,undecided,,,
+792,225,undecided,,,
+792,324,undecided,,,
+793,169,undecided,,,
+793,225,no matrix,congruence,61,certificate
+795,100,no matrix,congruence,159,certificate
+795,196,no matrix,congruence,159,certificate
+796,64,no matrix,congruence,199,certificate
+796,100,no matrix,congruence,199,certificate
+796,196,no matrix,congruence,199,certificate
+796,256,no matrix,congruence,199,certificate
+798,49,undecided,,,
+798,100,undecided,,,
+798,121,undecided,,,
+798,289,undecided,,,
+799,36,no matrix,congruence,799,certificate
+799,100,no matrix,congruence,799,certificate
+799,144,no matrix,congruence,799,certificate
+799,196,no matrix,congruence,799,certificate
+799,225,no matrix,congruence,799,certificate
+799,289,undecided,,,
+799,324,no matrix,congruence,799,certificate
+800,36,undecided,,,
+800,49,undecided,,,
+800,81,undecided,,,
+800,121,undecided,,,
+800,169,undecided,,,
+800,196,undecided,,,
+801,100,no matrix,congruence,89,certificate
+801,196,no matrix,congruence,89,certificate
+802,100,no matrix,congruence,401,certificate
+803,36,undecided,,,
+803,100,undecided,,,
+803,144,no matrix,congruence,73,certificate
+803,196,no matrix,congruence,73,certificate
+803,225,no matrix,congruence,73,certificate
+803,324,no matrix,congruence,73,certificate
+805,36,undecided,,,
+805,144,undecided,,,
+805,196,undecided,,,
+805,324,undecided,,,
+806,196,undecided,,,
+806,256,undecided,,,
+806,324,undecided,,,
+807,100,no matrix,congruence,269,certificate
+808,36,undecided,,,
+808,100,no matrix,congruence,101,certificate
+808,225,no matrix,congruence,101,certificate
+810,64,undecided,,,
+810,169,undecided,,,
+810,361,undecided,,,
+812,36,undecided,,,
+812,64,undecided,,,
+812,144,undecided,,,
+812,196,undecided,,,
+812,324,undecided,,,
+813,100,no matrix,congruence,271,certificate
+813,196,no matrix,congruence,271,certificate
+814,36,no matrix,congruence,407,certificate
+814,64,no matrix,congruence,407,certificate
+814,100,no matrix,congruence,407,certificate
+814,144,no matrix,congruence,407,certificate
+814,196,undecided,,,
+814,225,no matrix,congruence,74,certificate
+814,256,no matrix,congruence,407,certificate
+814,324,no matrix,congruence,407,certificate
+815,36,no matrix,congruence,163,certificate
+815,144,no matrix,congruence,163,certificate
+816,49,undecided,,,
+816,81,undecided,,,
+816,100,undecided,,,
+816,121,undecided,,,
+816,144,undecided,,,
+816,169,undecided,,,
+816,196,undecided,,,
+816,225,undecided,,,
+816,324,undecided,,,
+816,361,undecided,,,
+817,49,undecided,,,
+818,100,no matrix,congruence,409,certificate
+819,36,undecided,,,
+819,81,undecided,,,
+819,100,undecided,,,
+819,121,undecided,,,
+819,169,undecided,,,
+819,196,undecided,,,
+819,225,undecided,,,
+819,324,undecided,,,
+819,361,undecided,,,
+820,36,no matrix,congruence,205,certificate
+820,81,undecided,,,
+820,196,no matrix,congruence,205,certificate
+820,324,undecided,,,
+824,64,undecided,,,
+824,196,no matrix,congruence,103,certificate
+824,256,no matrix,congruence,103,certificate
+825,36,undecided,,,
+825,81,undecided,,,
+825,100,undecided,,,
+825,144,undecided,,,
+825,196,undecided,,,
+825,225,undecided,,,
+825,324,undecided,,,
+826,36,no matrix,congruence,413,certificate
+826,64,no matrix,congruence,413,certificate
+826,100,no matrix,congruence,413,certificate
+826,144,no matrix,congruence,413,certificate
+826,196,undecided,,,
+826,225,no matrix,congruence,118,certificate
+826,324,no matrix,congruence,59,certificate
+828,36,undecided,,,
+828,64,undecided,,,
+828,81,undecided,,,
+828,144,undecided,,,
+828,169,undecided,,,
+828,196,undecided,,,
+828,256,undecided,,,
+828,324,undecided,,,
+829,225,no matrix,congruence,829,certificate
+830,36,no matrix,congruence,415,certificate
+830,64,no matrix,congruence,415,certificate
+830,144,no matrix,congruence,83,certificate
+830,196,no matrix,congruence,83,certificate
+830,324,no matrix,congruence,83,certificate
+831,36,no matrix,congruence,277,certificate
+831,81,no matrix,congruence,277,certificate
+831,324,no matrix,congruence,277,certificate
+832,81,undecided,,,
+832,100,undecided,,,
+832,169,undecided,,,
+832,196,undecided,,,
+832,225,undecided,,,
+832,289,undecided,,,
+832,361,undecided,,,
+833,36,undecided,,,
+833,100,undecided,,,
+833,144,undecided,,,
+833,169,undecided,,,
+834,100,no matrix,congruence,139,certificate
+834,196,no matrix,congruence,139,certificate
+835,36,no matrix,congruence,167,certificate
+835,144,no matrix,congruence,167,certificate
+835,196,no matrix,congruence,167,certificate
+835,324,no matrix,congruence,167,certificate
+836,36,undecided,,,
+836,100,undecided,,,
+836,196,undecided,,,
+836,225,undecided,,,
+836,324,no matrix,congruence,209,certificate
+837,100,undecided,,,
+837,196,undecided,,,
+837,361,undecided,,,
+838,36,no matrix,congruence,419,certificate
+838,100,no matrix,congruence,419,certificate
+838,196,no matrix,congruence,419,certificate
+838,225,no matrix,congruence,419,certificate
+838,324,no matrix,congruence,419,certificate
+839,36,no matrix,congruence,839,certificate
+839,100,no matrix,congruence,839,certificate
+839,144,no matrix,congruence,839,certificate
+839,196,no matrix,congruence,839,certificate
+839,225,no matrix,congruence,839,certificate
+839,324,no matrix,congruence,839,certificate
+840,36,undecided,,,
+840,49,undecided,,,
+840,81,undecided,,,
+840,100,exists,paper,GSI-R-0023,paper
+840,121,undecided,,,
+840,144,undecided,,,
+840,169,undecided,,,
+840,196,undecided,,,
+840,225,undecided,,,
+840,256,undecided,,,
+840,289,undecided,,,
+840,324,undecided,,,
+842,36,no matrix,congruence,421,certificate
+842,324,no matrix,congruence,421,certificate
+844,100,no matrix,congruence,211,certificate
+846,36,undecided,,,
+846,64,no matrix,congruence,141,certificate
+846,81,undecided,,,
+846,144,undecided,,,
+846,196,no matrix,congruence,423,certificate
+846,256,no matrix,congruence,141,certificate
+846,324,undecided,,,
+847,36,undecided,,,
+847,81,undecided,,,
+847,144,no matrix,congruence,121,certificate
+847,225,undecided,,,
+848,36,undecided,,,
+848,100,undecided,,,
+848,225,no matrix,congruence,106,certificate
+850,36,undecided,,,
+850,64,undecided,,,
+850,121,undecided,,,
+850,144,undecided,,,
+850,196,undecided,,,
+850,256,undecided,,,
+850,324,undecided,,,
+851,36,no matrix,congruence,851,certificate
+851,100,no matrix,congruence,851,certificate
+851,144,no matrix,congruence,851,certificate
+851,196,no matrix,congruence,851,certificate
+851,225,no matrix,congruence,851,certificate
+851,324,no matrix,congruence,851,certificate
+852,36,undecided,,,
+852,64,no matrix,congruence,213,certificate
+852,81,no matrix,congruence,142,certificate
+852,144,undecided,,,
+852,225,undecided,,,
+852,256,no matrix,congruence,71,certificate
+852,324,no matrix,congruence,71,certificate
+854,64,no matrix,congruence,427,certificate
+854,169,undecided,,,
+855,36,undecided,,,
+855,49,undecided,,,
+855,81,undecided,,,
+855,100,undecided,,,
+855,121,undecided,,,
+855,144,undecided,,,
+855,196,undecided,,,
+855,225,undecided,,,
+855,289,undecided,,,
+855,324,undecided,,,
+856,36,undecided,,,
+856,324,no matrix,congruence,107,certificate
+858,64,no matrix,congruence,143,certificate
+858,81,undecided,,,
+858,144,undecided,,,
+858,196,undecided,,,
+858,256,no matrix,congruence,143,certificate
+858,324,undecided,,,
+860,36,undecided,,,
+860,64,no matrix,congruence,215,certificate
+860,121,undecided,,,
+860,144,undecided,,,
+861,36,undecided,,,
+861,81,undecided,,,
+861,100,no matrix,congruence,123,certificate
+861,144,undecided,,,
+861,225,undecided,,,
+861,324,undecided,,,
+862,36,no matrix,congruence,431,certificate
+862,64,no matrix,congruence,431,certificate
+862,100,no matrix,congruence,431,certificate
+862,144,no matrix,congruence,431,certificate
+862,225,no matrix,congruence,431,certificate
+862,256,no matrix,congruence,431,certificate
+862,324,no matrix,congruence,431,certificate
+863,36,no matrix,congruence,863,certificate
+863,144,no matrix,congruence,863,certificate
+863,324,no matrix,congruence,863,certificate
+864,49,undecided,,,
+864,81,undecided,,,
+864,169,undecided,,,
+864,361,undecided,,,
+866,36,no matrix,congruence,433,certificate
+866,324,no matrix,congruence,433,certificate
+868,196,undecided,,,
+869,36,no matrix,congruence,869,certificate
+869,100,no matrix,congruence,869,certificate
+869,144,no matrix,congruence,79,certificate
+869,225,no matrix,congruence,79,certificate
+869,324,no matrix,congruence,79,certificate
+870,49,undecided,,,
+871,36,no matrix,congruence,871,certificate
+871,100,no matrix,congruence,871,certificate
+871,144,undecided,,,
+871,196,no matrix,congruence,67,certificate
+871,225,no matrix,congruence,67,certificate
+871,324,no matrix,congruence,67,certificate
+872,36,undecided,,,
+872,100,no matrix,congruence,109,certificate
+872,196,no matrix,congruence,109,certificate
+872,225,no matrix,congruence,109,certificate
+872,324,no matrix,congruence,109,certificate
+873,100,no matrix,congruence,97,certificate
+873,196,no matrix,congruence,97,certificate
+874,36,no matrix,congruence,437,certificate
+874,64,no matrix,congruence,437,certificate
+874,100,no matrix,congruence,437,certificate
+874,144,no matrix,congruence,437,certificate
+874,196,undecided,,,
+874,225,no matrix,congruence,437,certificate
+874,256,no matrix,congruence,437,certificate
+874,324,no matrix,congruence,437,certificate
+875,36,undecided,,,
+876,36,undecided,,,
+876,64,undecided,,,
+876,100,undecided,,,
+876,144,undecided,,,
+876,225,no matrix,congruence,73,certificate
+878,64,no matrix,congruence,439,certificate
+878,100,no matrix,congruence,439,certificate
+878,196,no matrix,congruence,439,certificate
+878,256,no matrix,congruence,439,certificate
+880,36,undecided,,,
+880,49,undecided,,,
+880,64,undecided,,,
+880,81,undecided,,,
+880,100,undecided,,,
+880,144,undecided,,,
+880,169,undecided,,,
+880,196,undecided,,,
+880,225,undecided,,,
+880,289,no matrix,congruence,55,certificate
+880,324,undecided,,,
+882,196,undecided,,,
+882,256,undecided,,,
+884,64,undecided,,,
+884,100,undecided,,,
+884,144,undecided,,,
+884,196,undecided,,,
+884,225,undecided,,,
+884,256,undecided,,,
+884,324,undecided,,,
+885,36,no matrix,congruence,295,certificate
+885,81,no matrix,congruence,295,certificate
+885,100,no matrix,congruence,177,certificate
+885,144,no matrix,congruence,295,certificate
+885,196,no matrix,congruence,177,certificate
+885,225,undecided,,,
+885,324,no matrix,congruence,59,certificate
+886,36,no matrix,congruence,443,certificate
+886,324,no matrix,congruence,443,certificate
+887,36,no matrix,congruence,887,certificate
+887,144,no matrix,congruence,887,certificate
+887,196,no matrix,congruence,887,certificate
+887,324,no matrix,congruence,887,certificate
+888,36,undecided,,,
+888,49,undecided,,,
+888,100,no matrix,congruence,111,certificate
+888,144,undecided,,,
+888,196,undecided,,,
+888,225,no matrix,congruence,74,certificate
+889,361,undecided,,,
+890,36,undecided,,,
+890,64,no matrix,congruence,445,certificate
+890,144,no matrix,congruence,89,certificate
+890,256,no matrix,congruence,445,certificate
+891,81,undecided,,,
+891,361,undecided,,,
+892,64,no matrix,congruence,223,certificate
+892,196,no matrix,congruence,223,certificate
+892,256,no matrix,congruence,223,certificate
+893,36,no matrix,congruence,893,certificate
+893,100,no matrix,congruence,893,certificate
+893,144,no matrix,congruence,893,certificate
+893,196,no matrix,congruence,893,certificate
+893,225,no matrix,congruence,893,certificate
+893,324,no matrix,congruence,893,certificate
+894,100,no matrix,congruence,149,certificate
+895,36,no matrix,congruence,179,certificate
+895,100,no matrix,congruence,179,certificate
+895,144,no matrix,congruence,179,certificate
+895,225,no matrix,congruence,179,certificate
+895,324,no matrix,congruence,179,certificate
+896,36,undecided,,,
+896,64,undecided,,,
+896,100,undecided,,,
+896,169,undecided,,,
+896,196,undecided,,,
+896,289,undecided,,,
+897,36,undecided,,,
+897,81,undecided,,,
+897,100,undecided,,,
+897,144,undecided,,,
+897,169,undecided,,,
+897,196,undecided,,,
+897,225,undecided,,,
+897,324,undecided,,,
+899,36,no matrix,congruence,899,certificate
+899,100,undecided,,,
+899,144,no matrix,congruence,899,certificate
+899,196,undecided,,,
+899,225,no matrix,congruence,899,certificate
+899,324,no matrix,congruence,899,certificate
+900,36,undecided,,,
+900,49,undecided,,,
+900,64,undecided,,,
+900,121,undecided,,,
+900,144,undecided,,,
+900,169,undecided,,,
+900,196,undecided,,,
+900,256,undecided,,,
+900,289,undecided,,,
+901,36,undecided,,,
+901,100,undecided,,,
+901,144,undecided,,,
+901,196,undecided,,,
+901,225,undecided,,,
+901,324,no matrix,congruence,53,certificate
+902,36,undecided,,,
+902,64,no matrix,congruence,451,certificate
+902,100,undecided,,,
+902,144,undecided,,,
+902,196,undecided,,,
+902,225,no matrix,congruence,82,certificate
+902,256,no matrix,congruence,451,certificate
+902,324,undecided,,,
+904,36,undecided,,,
+905,225,undecided,,,
+906,64,no matrix,congruence,151,certificate
+906,100,no matrix,congruence,453,certificate
+906,256,undecided,,,
+906,361,undecided,,,
+908,36,no matrix,congruence,227,certificate
+908,196,no matrix,congruence,227,certificate
+908,324,no matrix,congruence,227,certificate
+909,100,no matrix,congruence,101,certificate
+909,196,no matrix,congruence,101,certificate
+910,64,undecided,,,
+910,81,undecided,,,
+910,100,undecided,,,
+910,121,undecided,,,
+910,225,undecided,,,
+911,36,no matrix,congruence,911,certificate
+911,100,no matrix,congruence,911,certificate
+911,144,no matrix,congruence,911,certificate
+911,225,no matrix,congruence,911,certificate
+911,324,no matrix,congruence,911,certificate
+911,361,undecided,,,
+912,49,undecided,,,
+912,100,undecided,,,
+912,121,undecided,,,
+912,169,undecided,,,
+912,225,undecided,,,
+912,289,undecided,,,
+913,225,no matrix,congruence,83,certificate
+915,36,no matrix,congruence,305,certificate
+915,81,no matrix,congruence,305,certificate
+915,121,undecided,,,
+915,169,undecided,,,
+915,324,no matrix,congruence,61,certificate
+916,36,no matrix,congruence,229,certificate
+916,289,undecided,,,
+916,324,no matrix,congruence,229,certificate
+917,36,no matrix,congruence,917,certificate
+917,100,no matrix,congruence,131,certificate
+917,144,no matrix,congruence,131,certificate
+917,196,no matrix,congruence,131,certificate
+917,225,no matrix,congruence,131,certificate
+917,324,no matrix,congruence,131,certificate
+918,64,undecided,,,
+918,100,undecided,,,
+918,169,undecided,,,
+918,196,undecided,,,
+918,256,undecided,,,
+918,361,undecided,,,
+919,100,no matrix,congruence,919,certificate
+920,36,undecided,,,
+920,64,undecided,,,
+920,100,undecided,,,
+920,144,undecided,,,
+920,169,undecided,,,
+920,225,undecided,,,
+920,256,undecided,,,
+920,289,no matrix,congruence,115,certificate
+920,324,undecided,,,
+921,289,undecided,,,
+922,100,no matrix,congruence,461,certificate
+923,36,no matrix,congruence,923,certificate
+923,100,undecided,,,
+923,144,no matrix,congruence,923,certificate
+923,196,no matrix,congruence,71,certificate
+923,324,no matrix,congruence,71,certificate
+924,36,undecided,,,
+924,81,undecided,,,
+924,144,undecided,,,
+924,225,undecided,,,
+924,324,undecided,,,
+925,121,undecided,,,
+926,64,no matrix,congruence,463,certificate
+926,256,no matrix,congruence,463,certificate
+927,196,no matrix,congruence,103,certificate
+928,36,undecided,,,
+928,100,undecided,,,
+928,196,undecided,,,
+928,225,undecided,,,
+928,324,undecided,,,
+930,36,undecided,,,
+930,81,no matrix,congruence,155,certificate
+930,144,undecided,,,
+930,196,undecided,,,
+930,225,undecided,,,
+930,256,undecided,,,
+930,324,undecided,,,
+930,361,undecided,,,
+931,100,undecided,,,
+931,121,undecided,,,
+932,64,no matrix,congruence,233,certificate
+932,256,no matrix,congruence,233,certificate
+933,36,no matrix,congruence,311,certificate
+933,81,no matrix,congruence,311,certificate
+933,100,no matrix,congruence,311,certificate
+933,144,no matrix,congruence,311,certificate
+933,196,no matrix,congruence,311,certificate
+933,225,no matrix,congruence,311,certificate
+933,324,no matrix,congruence,311,certificate
+934,36,no matrix,congruence,467,certificate
+934,196,no matrix,congruence,467,certificate
+934,324,no matrix,congruence,467,certificate
+935,36,undecided,,,
+935,100,undecided,,,
+935,144,undecided,,,
+935,196,undecided,,,
+935,225,undecided,,,
+935,324,undecided,,,
+936,49,undecided,,,
+936,64,undecided,,,
+936,81,undecided,,,
+936,100,undecided,,,
+936,121,undecided,,,
+936,144,undecided,,,
+936,169,undecided,,,
+936,196,undecided,,,
+936,225,undecided,,,
+936,256,undecided,,,
+936,324,undecided,,,
+936,361,undecided,,,
+938,64,no matrix,congruence,469,certificate
+939,36,no matrix,congruence,313,certificate
+939,81,no matrix,congruence,313,certificate
+939,324,no matrix,congruence,313,certificate
+940,36,no matrix,congruence,235,certificate
+940,64,no matrix,congruence,235,certificate
+940,144,no matrix,congruence,235,certificate
+940,196,no matrix,congruence,235,certificate
+940,256,no matrix,congruence,235,certificate
+940,324,undecided,,,
+943,36,undecided,,,
+943,100,no matrix,congruence,943,certificate
+943,144,no matrix,congruence,943,certificate
+943,196,no matrix,congruence,943,certificate
+943,225,undecided,,,
+943,324,no matrix,congruence,943,certificate
+944,36,undecided,,,
+944,100,undecided,,,
+944,196,undecided,,,
+944,225,no matrix,congruence,118,certificate
+944,324,no matrix,congruence,59,certificate
+945,36,undecided,,,
+945,81,undecided,,,
+945,121,undecided,,,
+945,144,undecided,,,
+945,169,undecided,,,
+945,196,undecided,,,
+945,256,undecided,,,
+945,324,undecided,,,
+945,361,undecided,,,
+946,36,no matrix,congruence,473,certificate
+946,100,no matrix,congruence,473,certificate
+946,225,no matrix,congruence,86,certificate
+946,324,no matrix,congruence,473,certificate
+948,64,no matrix,congruence,237,certificate
+948,100,no matrix,congruence,237,certificate
+948,256,no matrix,congruence,79,certificate
+949,36,undecided,,,
+949,81,undecided,,,
+949,100,undecided,,,
+949,144,undecided,,,
+949,196,no matrix,congruence,73,certificate
+949,225,no matrix,congruence,73,certificate
+949,324,no matrix,congruence,73,certificate
+950,36,no matrix,congruence,475,certificate
+950,64,no matrix,congruence,475,certificate
+950,100,undecided,,,
+950,121,undecided,,,
+950,144,undecided,,,
+950,196,undecided,,,
+950,225,undecided,,,
+950,256,no matrix,congruence,95,certificate
+950,324,no matrix,congruence,475,certificate
+952,36,undecided,,,
+952,64,undecided,,,
+952,100,undecided,,,
+952,144,undecided,,,
+952,169,undecided,,,
+952,196,undecided,,,
+952,225,undecided,,,
+952,324,undecided,,,
+952,361,undecided,,,
+954,64,no matrix,congruence,159,certificate
+954,100,no matrix,congruence,159,certificate
+954,169,undecided,,,
+954,196,no matrix,congruence,159,certificate
+954,256,no matrix,congruence,159,certificate
+955,36,no matrix,congruence,191,certificate
+955,100,no matrix,congruence,191,certificate
+955,144,no matrix,congruence,191,certificate
+955,225,undecided,,,
+955,324,no matrix,congruence,191,certificate
+956,36,no matrix,congruence,239,certificate
+956,64,no matrix,congruence,239,certificate
+956,100,no matrix,congruence,239,certificate
+956,144,no matrix,congruence,239,certificate
+956,225,no matrix,congruence,239,certificate
+956,256,no matrix,congruence,239,certificate
+956,324,no matrix,congruence,239,certificate
+957,36,no matrix,congruence,319,certificate
+957,81,no matrix,congruence,319,certificate
+957,100,undecided,,,
+957,144,undecided,,,
+957,196,undecided,,,
+957,225,undecided,,,
+957,289,undecided,,,
+957,324,undecided,,,
+958,36,no matrix,congruence,479,certificate
+958,64,no matrix,congruence,479,certificate
+958,100,no matrix,congruence,479,certificate
+958,144,no matrix,congruence,479,certificate
+958,196,no matrix,congruence,479,certificate
+958,225,no matrix,congruence,479,certificate
+958,256,no matrix,congruence,479,certificate
+958,324,no matrix,congruence,479,certificate
+959,36,no matrix,congruence,959,certificate
+959,100,no matrix,congruence,137,certificate
+959,144,no matrix,congruence,137,certificate
+959,225,no matrix,congruence,137,certificate
+960,49,undecided,,,
+960,81,undecided,,,
+960,100,exists,paper,GSI-R-0023,paper
+960,121,undecided,,,
+960,144,undecided,,,
+960,169,undecided,,,
+960,196,undecided,,,
+960,225,undecided,,,
+960,289,undecided,,,
+960,324,undecided,,,
+960,361,undecided,,,
+962,121,undecided,,,
+962,196,undecided,,,
+962,324,undecided,,,
+963,81,undecided,,,
+965,36,no matrix,congruence,193,certificate
+965,144,no matrix,congruence,193,certificate
+966,36,undecided,,,
+966,81,no matrix,congruence,161,certificate
+966,144,undecided,,,
+966,169,undecided,,,
+966,256,undecided,,,
+966,324,undecided,,,
+968,36,undecided,,,
+968,81,undecided,,,
+968,225,undecided,,,
+969,36,no matrix,congruence,323,certificate
+969,81,no matrix,congruence,323,certificate
+969,100,undecided,,,
+969,144,undecided,,,
+969,169,undecided,,,
+969,196,undecided,,,
+969,225,undecided,,,
+969,289,undecided,,,
+969,324,undecided,,,
+970,36,no matrix,congruence,485,certificate
+970,64,no matrix,congruence,485,certificate
+970,144,no matrix,congruence,97,certificate
+971,225,no matrix,congruence,971,certificate
+972,361,undecided,,,
+973,100,no matrix,congruence,139,certificate
+973,196,no matrix,congruence,139,certificate
+974,64,no matrix,congruence,487,certificate
+974,256,no matrix,congruence,487,certificate
+975,36,undecided,,,
+975,81,undecided,,,
+975,100,undecided,,,
+975,121,undecided,,,
+975,225,undecided,,,
+975,324,undecided,,,
+975,361,undecided,,,
+976,36,undecided,,,
+976,100,undecided,,,
+976,169,undecided,,,
+976,196,undecided,,,
+976,225,no matrix,congruence,122,certificate
+979,36,no matrix,congruence,979,certificate
+979,100,undecided,,,
+979,144,no matrix,congruence,89,certificate
+979,196,no matrix,congruence,89,certificate
+979,225,no matrix,congruence,89,certificate
+979,324,no matrix,congruence,89,certificate
+980,36,undecided,,,
+980,64,undecided,,,
+980,121,undecided,,,
+980,144,undecided,,,
+980,256,undecided,,,
+981,36,undecided,,,
+981,81,undecided,,,
+981,100,no matrix,congruence,109,certificate
+981,144,no matrix,congruence,109,certificate
+981,196,no matrix,congruence,109,certificate
+981,225,no matrix,congruence,109,certificate
+981,324,no matrix,congruence,109,certificate
+982,36,no matrix,congruence,491,certificate
+982,100,no matrix,congruence,491,certificate
+982,225,no matrix,congruence,491,certificate
+982,324,no matrix,congruence,491,certificate
+983,36,no matrix,congruence,983,certificate
+983,144,no matrix,congruence,983,certificate
+983,196,no matrix,congruence,983,certificate
+983,324,no matrix,congruence,983,certificate
+984,36,undecided,,,
+984,100,no matrix,congruence,123,certificate
+984,144,undecided,,,
+984,196,undecided,,,
+984,225,no matrix,congruence,82,certificate
+986,36,undecided,,,
+986,64,no matrix,congruence,493,certificate
+986,100,undecided,,,
+986,144,undecided,,,
+986,196,undecided,,,
+986,225,undecided,,,
+986,256,undecided,,,
+986,324,undecided,,,
+987,36,undecided,,,
+987,81,no matrix,congruence,329,certificate
+987,144,no matrix,congruence,329,certificate
+987,196,undecided,,,
+987,324,undecided,,,
+988,64,no matrix,congruence,247,certificate
+988,100,undecided,,,
+988,121,undecided,,,
+988,144,undecided,,,
+988,196,undecided,,,
+988,225,undecided,,,
+988,256,no matrix,congruence,247,certificate
+988,289,undecided,,,
+988,324,undecided,,,
+989,36,no matrix,congruence,989,certificate
+989,144,no matrix,congruence,989,certificate
+989,324,no matrix,congruence,989,certificate
+990,36,undecided,,,
+990,64,undecided,,,
+990,81,undecided,,,
+990,144,undecided,,,
+990,169,undecided,,,
+990,196,undecided,,,
+990,225,undecided,,,
+990,324,undecided,,,
+991,100,no matrix,congruence,991,certificate
+992,36,undecided,,,
+992,144,undecided,,,
+992,196,undecided,,,
+992,225,undecided,,,
+992,256,undecided,,,
+994,36,no matrix,congruence,497,certificate
+994,64,no matrix,congruence,497,certificate
+994,144,no matrix,congruence,497,certificate
+994,225,undecided,,,
+994,256,no matrix,congruence,71,certificate
+994,324,no matrix,congruence,71,certificate
+995,36,no matrix,congruence,199,certificate
+995,100,no matrix,congruence,199,certificate
+995,144,no matrix,congruence,199,certificate
+995,196,no matrix,congruence,199,certificate
+995,225,no matrix,congruence,199,certificate
+996,36,undecided,,,
+996,81,no matrix,congruence,166,certificate
+996,196,no matrix,congruence,83,certificate
+996,324,no matrix,congruence,83,certificate
+998,100,no matrix,congruence,499,certificate
+999,49,undecided,,,
+999,100,no matrix,congruence,111,certificate
+999,196,undecided,,,
+1000,121,undecided,,,
