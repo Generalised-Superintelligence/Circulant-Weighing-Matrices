@@ -1,6 +1,6 @@
 # Circulant weighing matrices
 
-Checkers and data for two GSI papers on circulant weighing matrices.
+Lean proofs, checkers and data for two GSI papers on circulant weighing matrices.
 [GSI-R-0023](https://generalised.si/research/circulant-weighing-matrices-120r-100): proper
 circulant weighing matrices CW(120r, 100) exist for every r ≥ 2, which settles 7 orders from 240 to
 960 that La Jolla version 2.0 lists “Open”.
@@ -20,10 +20,54 @@ of GSI-R-0005.
 
 | Path | What it checks | Command | Time |
 |---|---|---|---|
+| `lean/` | every result of both papers that the files cover, in Lean 4: the lifting rule; CW(120r, 100) for every r ≥ 2, the seven open orders, all 176 pairs, and the failure at r = 1; the 6 and 12 classes with properness and pairwise inequivalence; the 199 rows of weight 4 and 10 of weight 16 | `lake build` | 1 min |
 | `checks/gsi-r-0023/check.py` | the identities B·C⁽⁻¹⁾ = 0 and B·B⁽⁻¹⁾ + C·C⁽⁻¹⁾ = 100 for the base pair and its shape; the matrices for r = 2 to 12 by a dense test; the full product WWᵀ for r = 2 and 3; a second test for r up to 200; all 176 pairs in `data/pairs_120_100.json`; the orders 120r up to 1000 against the families 62m, 66m and 142m; controls that must fail | `python3 check.py` | 1.4 s |
 | `checks/gsi-r-0005/check_objects.py` | weight, autocorrelation, properness and pairwise inequivalence of the 6 classes of CW(120, 36) and the 12 of CW(180, 36); the 199 weight-4 rows and the 10 weight-16 rows; controls | `python3 -I check_objects.py .` | 0.2 s |
 | `checks/gsi-r-0005/check_orbits.py` | the orbit sizes and the numbers of distinct first rows of the 6 and 12 classes | `python3 -I check_orbits.py .` | 0.4 s |
 | `checks/gsi-r-0005/CW120_180.lean` | weight and autocorrelation of one CW(120, 36) and one CW(180, 36) in the Lean 4 kernel, and that a copy of the first with one position moved is not a CW | `lean CW120_180.lean` | 13 s |
+
+## The Lean proofs
+
+The main theorems, in `lean/CirculantWeighing/`:
+
+```lean
+theorem weight100 (r : Nat) (hr : 2 ≤ r) :
+    IsCW (120 * r) 100 (A r) ∧ IsProper (120 * r) (A r)
+
+theorem weight100_orders :
+    ∀ n ∈ [240, 360, 480, 600, 720, 840, 960], ∃ a, IsCW n 100 a ∧ IsProper n a
+
+theorem pairs100 (i j r : Nat) (hi : i < 16) (hj : j < 11) (hr : 2 ≤ r) :
+    IsCW (120 * r) 100 (lift r (Bs i) (Cs j)) ∧ IsProper (120 * r) (lift r (Bs i) (Cs j))
+
+theorem cw180 (i : Nat) (hi : i < 12) : IsCW 180 36 (row180 i) ∧ IsProper 180 (row180 i)
+
+theorem cw180_inequivalent (i j : Nat) (hi : i < 12) (hj : j < 12) (hij : i ≠ j) :
+    ¬ Equivalent 180 (row180 i) (row180 j)
+```
+
+`IsCW n k a` says that the n × n circulant matrix with first row a has entries 0, ±1 and
+W Wᵀ = kI; `IsProper` and `Equivalent` are the definitions above, stated in
+[`Basic.lean`](lean/CirculantWeighing/Basic.lean). The general lifting rule is `lift_isCW` and
+`lift_isProper` in [`Lift.lean`](lean/CirculantWeighing/Lift.lean). The proofs are described in
+[`docs/proofs.md`](docs/proofs.md).
+
+| File | Content |
+|---|---|
+| `Basic.lean` | definitions; the matrix condition is the autocorrelation condition |
+| `Sum.lean` | finite sums; bounded quantifiers the kernel evaluates |
+| `Lift.lean` | the lifting rule; symmetry of the autocorrelation; the cross-correlation of a periodic sequence |
+| `Check.lean` | Boolean tests the kernel evaluates, each with a proof that it implies what it tests |
+| `Weight100.lean` | GSI-R-0023: CW(120r, 100) for every r ≥ 2, the seven open orders, the failure at r = 1 |
+| `Pairs100.lean` | GSI-R-0023: the 176 pairs, and the inequivalence of the 16 B and of the 11 C |
+| `Classes36.lean` | GSI-R-0005: the 6 classes of CW(120, 36) and the 12 of CW(180, 36) |
+| `Weight4.lean`, `Weight16.lean` | GSI-R-0005: the 199 orders of weight 4 and the 10 of weight 16 |
+| `Data100.lean`, `Data36.lean` | the sequences, written from the JSON files by `lean/scripts/data.py` |
+
+The proofs use core Lean 4.35.0 and nothing else: no Mathlib, no `sorry`, no `native_decide`. The
+finite computations are run by the kernel with `decide +kernel`. Every main theorem depends only
+on the axioms `propext`, `Classical.choice` and `Quot.sound`; `lake build` prints the list for
+each.
 
 ## The checkers
 
@@ -46,7 +90,7 @@ Run `python3 aux/lajolla_rows.py cwm.json`. The recorded output is `aux/lajolla_
   their kind, and they count no inequivalent matrices at any order. They say nothing about
   CW(120, 100) itself (r = 1), where the construction fails. No one outside the lab has reviewed the
   result. Each matrix is its own certificate, so the check needs no trust in the lab; the proof for
-  every r ≥ 2 is on the paper's page.
+  every r ≥ 2 is on the paper's page and in `lean/`.
 - GSI-R-0023: the rule is Sitjar's (Lemma 1 and Corollary 2 of his paper, traced there to Schmidt
   and Smith). The paper adds the pair of sequences of length 120 and weight 100. “Open” is the
   entry of `cwm.json` at commit a0b0e52 of 12 November 2026; the repository may change, and the word
@@ -61,7 +105,6 @@ Run `python3 aux/lajolla_rows.py cwm.json`. The recorded output is `aux/lajolla_
   audited by computation, so other errors may remain. The paper does not locate the failure of the
   argument for Theorem 4.24 of Tan.
 - The discovery engine that found these results is not published.
-- Lean 4 proofs are in preparation.
 
 ## Citation
 

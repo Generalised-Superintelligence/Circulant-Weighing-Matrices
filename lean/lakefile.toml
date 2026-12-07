@@ -1,0 +1,5 @@
+name = "CirculantWeighing"
+defaultTargets = ["CirculantWeighing"]
+
+[[lean_lib]]
+name = "CirculantWeighing"
