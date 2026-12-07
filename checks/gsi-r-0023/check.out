@@ -1,0 +1,55 @@
+Checker: proper circulant weighing matrices CW(120 r, 100), r >= 2.  Python 3.15.0
+[0] data and auxiliary files against SHA256SUMS
+  3 files match
+[1] base pair (B, C) in Z[Z_120]
+  weights 80 and 20; row sums 0 and -10
+  B C^(-1) = 0: True (all 120 coefficients)
+  B B^(-1) + C C^(-1) = 100: True (all 120 coefficients)
+[2] the shape of the pair: H = sum of x^(24 j), j < 5 (the subgroup of order 5)
+  B H = 0: True (every residue class of B modulo 24 sums to 0)
+  B B^(-1) = 100 - 20 H: True
+  C = H E with E = -1 - x + x^12 - x^13: True
+  E E^(-1) = 4 in Z[Z_24]: True; hence C C^(-1) = 5 H * 4 = 20 H
+[3] the step in r: supports of B(x^r) and x C(x^r) (the proof is on the page)
+  r =  1: |supp B(x^r)| = 80 in the residue class 0 mod r, |supp x C(x^r)| = 20 in the class 1 mod r; common positions 12
+  r =  2: |supp B(x^r)| = 80 in the residue class 0 mod r, |supp x C(x^r)| = 20 in the class 1 mod r; common positions 0
+  r =  3: |supp B(x^r)| = 80 in the residue class 0 mod r, |supp x C(x^r)| = 20 in the class 1 mod r; common positions 0
+  r = 12: |supp B(x^r)| = 80 in the residue class 0 mod r, |supp x C(x^r)| = 20 in the class 1 mod r; common positions 0
+  r = 97: |supp B(x^r)| = 80 in the residue class 0 mod r, |supp x C(x^r)| = 20 in the class 1 mod r; common positions 0
+  r = 1 (the order 120 itself): B + xC satisfies a a^(-1) = 100 in Z[Z_120]: True, but its entries have absolute values [0, 1, 2]
+[4] CW(120 r, 100), r = 2..12: entries, weight, all periodic autocorrelations, properness (dense, exact)
+  r =  2  n =  240  weight 100, autocorrelation 0 at all  239 shifts: True; row sum -10; proper: True
+  r =  3  n =  360  weight 100, autocorrelation 0 at all  359 shifts: True; row sum -10; proper: True
+  r =  4  n =  480  weight 100, autocorrelation 0 at all  479 shifts: True; row sum -10; proper: True
+  r =  5  n =  600  weight 100, autocorrelation 0 at all  599 shifts: True; row sum -10; proper: True
+  r =  6  n =  720  weight 100, autocorrelation 0 at all  719 shifts: True; row sum -10; proper: True
+  r =  7  n =  840  weight 100, autocorrelation 0 at all  839 shifts: True; row sum -10; proper: True
+  r =  8  n =  960  weight 100, autocorrelation 0 at all  959 shifts: True; row sum -10; proper: True
+  r =  9  n = 1080  weight 100, autocorrelation 0 at all 1079 shifts: True; row sum -10; proper: True
+  r = 10  n = 1200  weight 100, autocorrelation 0 at all 1199 shifts: True; row sum -10; proper: True
+  r = 11  n = 1320  weight 100, autocorrelation 0 at all 1319 shifts: True; row sum -10; proper: True
+  r = 12  n = 1440  weight 100, autocorrelation 0 at all 1439 shifts: True; row sum -10; proper: True
+[5] the full matrix product W W^T = 100 I for the circulant W (no use of circulant structure), r in (2, 3)
+  r = 2: W is 240 x 240, entries in {0, +-1}: True; entries of W W^T different from 100 I: 0
+  r = 3: W is 360 x 360, entries in {0, +-1}: True; entries of W W^T different from 100 I: 0
+[6] second test (pairs of support elements, no dense convolution), r = 2..200
+  failures: []; largest order tested 24000
+[7] the files data/pairs_120_100.json: all 16 x 11 pairs (B_i, C_j)
+  B_i with B H = 0 and B B^(-1) = 100 - 20 H: 16 of 16; C_j = H E_j with C C^(-1) = 20 H: 11 of 11
+  pairwise inequivalent under translation and sign: 16 of 16 B_i, 11 of 11 C_j
+  pairs with B B^(-1) + C C^(-1) = 100 and B C^(-1) = 0: 176 of 176
+  proper CW(120 r, 100) from all 176 pairs for r = 2..12 (second test): 1936 matrices, 0 failures
+[8] the orders 120 r up to 1000, and the earlier families of the weight-100 row of Table 7 of Gordon (62m, 66m, 142m)
+  orders 120 r, r = 2..8: [240, 360, 480, 600, 720, 840, 960]
+  of these, orders in the families 62m, 66m, 142m: []
+  r < 400 with 120 r in those families: [11, 22, 31, 33, 44, 55, 62, 66, 71, 77, 88, 93, 99, 110, 121, 124, 132, 142, 143, 154, 155, 165, 176, 186, 187, 198, 209, 213, 217, 220, 231, 242, 248, 253, 264, 275, 279, 284, 286, 297, 308, 310, 319, 330, 341, 352, 355, 363, 372, 374, 385, 396]
+  these are exactly the r divisible by 11, 31 or 71: True
+[9] controls: the tests must accept a known CW, and must reject planted faults
+  accept: -1 + x + x^6 + x^7 is a CW(12, 4): True; proper: True
+  inflation of it to order 24 is a CW(24, 4): True, and is rejected as improper: True
+  one sign flipped in the matrix for r = 2: rejected by the dense test True, by the sparse test True
+  one entry moved to a free position (r = 2): rejected True / True
+  the same flipped matrix in the full product W W^T: 13200 entries differ from 100 I
+  C replaced by H (1 + x + x^12 + x^13), where E E^(-1) != 4: B B^(-1) + C C^(-1) = 100 fails: True
+conclusion: for every r tested (2..12 by the dense test, 2..200 by the second test) the first row B(x^r) + x C(x^r) is a proper CW(120 r, 100); the step for all r >= 2 is the proof on the page
+total 1.6 s, ALL CHECKS PASSED

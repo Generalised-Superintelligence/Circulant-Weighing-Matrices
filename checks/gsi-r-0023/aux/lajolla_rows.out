@@ -1,0 +1,14 @@
+bytes 1394831 md5 ccbabee2ceea7fdad738ec41a9744df8 (commit a0b0e52: ccbabee2ceea7fdad738ec41a9744df8) MATCH
+entries 15538 ; largest n 1000
+weight 100 (s = 10), multiples of 120:
+  CW(120,10)  status Open  comment ''
+  CW(240,10)  status Open  comment ''
+  CW(360,10)  status Open  comment ''
+  CW(480,10)  status Open  comment ''
+  CW(600,10)  status Open  comment ''
+  CW(720,10)  status Open  comment ''
+  CW(840,10)  status Open  comment ''
+  CW(960,10)  status Open  comment ''
+weight 100, status Yes or All: 39 orders; multiples of 120 among them: []
+weight 100, orders 100 <= n <= 1000 divisible by 62, 66 or 142: 36, statuses ['Yes']
+first Yes/All orders at weight 100: [124, 132, 142, 186, 198, 217, 231, 248, 264, 284, 310, 330]
